@@ -11,7 +11,6 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent
 BASE = "https://asknandco.com"
 PHONE_1, PHONE_1_TEL = "+91 98495 41701", "+919849541701"
-PHONE_2, PHONE_2_TEL = "+91 91776 38662", "+919177638662"
 EMAIL = "office@asknca.com"
 ADDRESS_HTML = ("C1, Spaces &amp; More Business Park @ Madhapur # 2, Plot # 27, Shilpi Enclave, "
                 "Durgam Cheruvu, Inorbit Mall Rd, Madhapur, Hyderabad, Telangana 500081")
@@ -660,7 +659,6 @@ def page(s):
       <p class="lit-sub">Share your notice, order or requirement and we will tell you what it involves and the next steps.</p>
       <div class="hero-ctas" style="margin-top:2rem">
         <a href="tel:{PHONE_1_TEL}" class="btn btn-brand btn-icon">{ICON_PHONE} {PHONE_1}</a>
-        <a href="tel:{PHONE_2_TEL}" class="btn btn-outline-white btn-icon">{ICON_PHONE} {PHONE_2}</a>
         <a href="/#contact" class="btn btn-outline-white">Send an Enquiry</a>
       </div>
     </div>
