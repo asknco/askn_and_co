@@ -268,7 +268,7 @@ def foot():
     </div>
   </footer>
 
-  <a href="https://wa.me/919177638662?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+  <a href="https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
     <span class="wa-tooltip">Chat with us</span>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="{WA_FLOAT_PATH}"/></svg>
   </a>
@@ -348,7 +348,7 @@ def article_page(a, others):
           <p>Speak to a partner at ASKN &amp; Co. LLP, Chartered Accountants in Madhapur, Hyderabad.</p>
           <div class="article-cta-actions">
             <a href="tel:+919849541701" class="btn btn-brand btn-icon">{ICON_PHONE} +91 98495 41701</a>
-            <a href="https://wa.me/919177638662?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20read%20your%20article%20and%20would%20like%20advice." target="_blank" rel="noopener" class="btn btn-outline-brand btn-icon">{ICON_WA} WhatsApp Us</a>
+            <a href="https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20read%20your%20article%20and%20would%20like%20advice." target="_blank" rel="noopener" class="btn btn-outline-brand btn-icon">{ICON_WA} WhatsApp Us</a>
           </div>
         </aside>
         <p class="article-disclaimer">This article is general information based on the law as at the date shown and is not professional advice. Please consult us before acting on it.</p>
