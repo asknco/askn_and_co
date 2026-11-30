@@ -2,7 +2,7 @@
 title: Documents Required for a Business Loan from a Bank: A Complete Checklist
 seo_title: Documents Required for a Business Loan: Bank Checklist
 description: Documents banks need for a business loan in India: KYC, ITRs, GST returns, CMA data, project report and property papers — and why loans get delayed.
-date: 2026-12-01
+date: 2025-06-17
 category: Banking & Finance
 ---
 

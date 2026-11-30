@@ -131,6 +131,10 @@ def read_article(path):
         meta["updated_obj"] = date.fromisoformat(meta["updated"]) if meta.get("updated") else None
     except ValueError as e:
         sys.exit(f"{path.name}: dates must look like 2026-03-01 ({e})")
+    for key in ("date", "updated"):
+        d = meta["date_obj"] if key == "date" else meta["updated_obj"]
+        if d and d > date.today():
+            sys.exit(f"{path.name}: '{key}: {meta[key]}' is in the future; use today's date or earlier")
     meta["slug"] = path.stem
     meta["author"] = meta.get("author") or FIRM
     meta["page_title"] = meta.get("seo_title") or f"{meta['title']} | {FIRM}"

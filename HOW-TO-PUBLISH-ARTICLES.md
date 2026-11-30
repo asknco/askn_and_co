@@ -9,7 +9,7 @@ Each article is a plain text file in `content/articles/`. A small script turns t
 3. Fill in the header between the `---` lines:
    - `title`: the headline. Use the words people actually type into Google.
    - `description`: one or two sentences, under 160 characters. Google shows this under the title.
-   - `date`: the publishing date, as `YYYY-MM-DD`.
+   - `date`: the publishing date, as `YYYY-MM-DD`. It must be today or earlier; the script stops if it is in the future.
    - `category`: for example Income Tax, GST, Company Law, Audit or International Tax.
    - `author`: optional. Naming the partner helps Google trust the article. If you leave it out, the firm is shown as the author.
    - `updated`: optional. Add this date when you revise an older article.
