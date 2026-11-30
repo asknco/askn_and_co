@@ -2,7 +2,7 @@
 title: CGTMSE: How Small Businesses Can Get Bank Loans Without Collateral
 seo_title: CGTMSE Collateral-Free Business Loan: How It Works
 description: How CGTMSE lets micro and small enterprises borrow without collateral — eligibility, how the guarantee works, the fee and how to apply through your bank.
-date: 2026-11-30
+date: 2025-03-11
 category: Banking & Finance
 author: CA Ramesh Aellanki
 ---

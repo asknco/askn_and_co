@@ -2,7 +2,7 @@
 title: Government Subsidies for New MSMEs in Telangana: What You Can Claim and How
 seo_title: Telangana MSME Subsidies: What You Can Claim and How
 description: Subsidies for new MSMEs in Telangana — investment and interest subsidy, power and stamp duty reimbursement, PMEGP — and how to claim them on time.
-date: 2026-11-30
+date: 2025-04-15
 category: Banking & Finance
 author: CA Ramesh Aellanki
 ---
