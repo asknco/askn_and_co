@@ -4,6 +4,7 @@ seo_title: How to Reply to an Income Tax Notice u/s 143(2)
 description: Received a scrutiny notice under section 143(2)? What it means, the time limits, how faceless assessment works and how to prepare a reply that holds up.
 date: 2026-08-11
 category: Income Tax
+author: CA Srivatsav Aellanki
 ---
 
 A notice under section 143(2) of the Income-tax Act, 1961 means your return has been selected for scrutiny assessment. It is not an allegation of wrongdoing, but it does mean the department will examine the return in detail, and the outcome depends heavily on how well you respond. This guide explains what to do from the day the notice arrives.

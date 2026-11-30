@@ -4,6 +4,7 @@ seo_title: CGTMSE Collateral-Free Business Loan: How It Works
 description: How CGTMSE lets micro and small enterprises borrow without collateral — eligibility, how the guarantee works, the fee and how to apply through your bank.
 date: 2026-11-30
 category: Banking & Finance
+author: CA Ramesh Aellanki
 ---
 
 For many small businesses, the biggest obstacle to a bank loan is not the business case — it is the lack of property to offer as security. The Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) exists to solve exactly this problem.

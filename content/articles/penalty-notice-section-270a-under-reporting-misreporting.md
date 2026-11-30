@@ -4,6 +4,7 @@ seo_title: Penalty Notice u/s 270A: Under-reporting & Misreporting
 description: Received a penalty notice under section 270A? How under-reporting and misreporting penalties work, 50% vs 200%, immunity under 270AA and how to reply.
 date: 2025-05-13
 category: Income Tax
+author: CA Srivatsav Aellanki
 ---
 
 When an assessment order makes additions to your income, it is very often accompanied by a second document: a notice under section 274 read with section 270A, proposing a **penalty for under-reporting or misreporting of income**. Many taxpayers focus entirely on the additions and treat the penalty notice as an afterthought. That is a mistake. The penalty can be as high as **200% of the tax** on the additions, and the way the notice is framed — and the way you respond to it — often decides whether any penalty is levied at all.

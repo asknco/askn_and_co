@@ -4,6 +4,7 @@ seo_title: Section 148 Reassessment Notice: Time Limits & Reply
 description: Received a section 148A or 148 notice? How income tax reassessment works, the time limits, how to reply to the show cause notice and when to challenge it.
 date: 2026-09-15
 category: Income Tax
+author: CA Srivatsav Aellanki
 ---
 
 A reassessment notice reopens an assessment year that has already been closed, on the ground that income has escaped assessment. Reassessment can lead to substantial additions, interest and penalty for years you thought were settled, so the response needs to be careful from the first step. The procedure was overhauled in 2021 and amended again from 1 September 2024.

@@ -4,6 +4,7 @@ seo_title: Income-tax Act 2025: Key Changes for Taxpayers Explained
 description: The Income-tax Act, 2025 replaces the 1961 Act from 1 April 2026. What changes — tax year, new section numbers, simpler drafting — and what stays the same.
 date: 2025-12-09
 category: Income Tax
+author: CA Srivatsav Aellanki
 ---
 
 The Income-tax Act, 1961 governed Indian income tax for more than six decades and was amended so often that it had become difficult to read. The Income-tax Act, 2025 replaces it from **1 April 2026**. The new Act is mainly a rewrite for simplicity, not a change in tax policy — but every taxpayer and adviser will notice the difference in how the law is organised and referred to.

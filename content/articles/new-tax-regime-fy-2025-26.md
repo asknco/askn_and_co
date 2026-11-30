@@ -5,6 +5,7 @@ description: New vs old tax regime for FY 2025-26 — revised slabs, the ₹12 l
 date: 2026-04-07
 updated: 2026-11-03
 category: Tax Strategy
+author: CA Srivatsav Aellanki
 ---
 
 The Finance Act, 2025 made the most significant change to personal income tax in years. The new tax regime under section 115BAC is the default for individuals and HUFs, and from FY 2025-26 (assessment year 2026-27) it is far more generous. Choosing between the two regimes is now a planning decision, not a formality.

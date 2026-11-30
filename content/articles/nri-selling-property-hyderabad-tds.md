@@ -4,6 +4,7 @@ seo_title: NRI Selling Property in Hyderabad: TDS & Capital Gains
 description: NRIs selling property in Hyderabad: buyer's TDS under section 195, capital gains tax, lower deduction certificate, exemptions and repatriation.
 date: 2026-06-16
 category: NRI Taxation
+author: CA Srivatsav Aellanki
 ---
 
 Many non-resident Indians own flats or plots in Hyderabad and sell them years later. The sale is taxed in India, and unlike a sale by a resident, the buyer must deduct tax at a high rate on the payment to the NRI. Planning before the sale agreement is signed can save a great deal of blocked money and paperwork.

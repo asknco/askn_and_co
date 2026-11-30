@@ -4,6 +4,7 @@ seo_title: RSU & ESOP Tax in India: Schedule FA Guide for Employees
 description: How foreign RSUs and ESOPs are taxed in India: perquisite at vesting, capital gains on sale, dividends, Form 67 tax credit and Schedule FA reporting.
 date: 2026-05-12
 category: Income Tax
+author: CA Srivatsav Aellanki
 ---
 
 Thousands of employees of multinational technology companies in Hyderabad receive restricted stock units (RSUs) or stock options (ESOPs) of their foreign parent company. These shares are taxed twice in India — once as salary and again when sold — and must be reported as foreign assets every year. Errors here are one of the most common reasons for income tax notices to salaried employees.

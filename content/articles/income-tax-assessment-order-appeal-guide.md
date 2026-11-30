@@ -4,6 +4,7 @@ seo_title: Income Tax Assessment Order Received? Appeal Guide
 description: Received an income tax assessment order with additions? Your options, stay of demand, penalty, and how an appeal before the CIT(A) and ITAT works.
 date: 2026-11-03
 category: Income Tax
+author: CA Srivatsav Aellanki
 ---
 
 An assessment order with additions often arrives with a large demand, a notice of demand payable within 30 days, and a penalty notice on top. It is natural to be worried. The good news is that an assessment order is not the final word: a large share of additions are reduced or deleted in appeal, particularly where the Assessing Officer has not properly examined the evidence. What decides the outcome is how quickly and how carefully you act in the next few weeks.
