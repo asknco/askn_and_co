@@ -25,7 +25,7 @@ A private limited company is the most common structure for startups and growing 
 - Passport-size photograph
 - Email address and mobile number for OTP verification
 
-Foreign nationals and NRIs provide a passport and an overseas address proof, notarised or apostilled in the country of residence as required.
+Foreign nationals and NRIs provide a passport and an overseas address proof, notarised or apostilled in the country of residence as required. See our [foreign subsidiary and NRI incorporation](/services/foreign-subsidiary-incorporation-hyderabad/) service.
 
 **For the registered office:**
 

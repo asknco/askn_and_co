@@ -44,6 +44,7 @@ SERVICES = [
     ("statutory-audit-hyderabad", "Audit &amp; Assurance"),
     ("itr-filing-tax-planning-hyderabad", "ITR Filing &amp; Tax Planning"),
     ("company-incorporation-hyderabad", "Company Incorporation"),
+    ("foreign-subsidiary-incorporation-hyderabad", "Foreign Subsidiary &amp; NRI Incorporation"),
     ("company-registration-roc-compliance-hyderabad", "ROC Compliance"),
     ("accounting-bookkeeping-virtual-cfo-hyderabad", "Accounting &amp; Virtual CFO"),
     ("international-tax-transfer-pricing-hyderabad", "International Tax"),

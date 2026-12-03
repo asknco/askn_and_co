@@ -80,4 +80,4 @@ The services can qualify as an export and be zero-rated under a Letter of Undert
 
 ## How we help
 
-ASKN & Co. LLP supports multinationals setting up and running GCCs in Hyderabad — incorporation, FEMA filings, transfer pricing, GST refunds, accounting and audit. See our [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [company incorporation](/services/company-incorporation-hyderabad/) services.
+ASKN & Co. LLP supports multinationals setting up and running GCCs in Hyderabad — incorporation, FEMA filings, transfer pricing, GST refunds, accounting and audit. See our [foreign subsidiary incorporation](/services/foreign-subsidiary-incorporation-hyderabad/), [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [company incorporation](/services/company-incorporation-hyderabad/) services.
