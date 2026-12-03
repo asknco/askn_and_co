@@ -217,11 +217,13 @@ SERVICES = [
     "slug": "company-incorporation-hyderabad",
     "nav": "Company Incorporation",
     "title": "Company Incorporation in Hyderabad — Pvt Ltd, LLP &amp; OPC | ASKN &amp; Co. LLP",
-    "desc": "Company incorporation in Hyderabad by Chartered Accountants: private limited, LLP and OPC registration with PAN, TAN, bank account and GST, handled end to end.",
+    "desc": "Company incorporation in Hyderabad by Chartered Accountants, from ₹8,000. Private limited, LLP and OPC registration with PAN, TAN, bank account and GST, handled end to end.",
     "h1": "Company Incorporation in Hyderabad — Private Limited, LLP &amp; OPC",
     "lead": "Register your private limited company, LLP or one person company with Chartered Accountants who also look after your tax, GST and compliance once you are up and running.",
     "service_type": "Company and LLP incorporation",
     "wa_message": "Hello ASKN & Co. LLP, I would like to incorporate a company.",
+    "price": {"label": "Company incorporation from", "amount": "₹8,000", "value": 8000,
+              "note": "Fixed fee, confirmed upfront"},
     "intro": [
       "Incorporating a company is quick on paper — a few online forms with the Ministry of Corporate Affairs. The decisions made at incorporation are what matter: the right structure, a name that will not clash with an existing trademark, the shareholding between founders, the authorised capital and a clear objects clause. These are expensive to change later. ASKN &amp; Co. LLP advises on each of them before filing, prepares the documents and handles the entire process through SPICe+ or FiLLiP. Once your documents are ready, incorporation is usually completed within one to two weeks.",
       "Most online incorporation services stop at the certificate. We do not. The first board meeting, the first auditor, share certificates, INC-20A, GST and professional tax registration, accounting and annual ROC compliance are all handled by the same partner-led team from day one. Founders can meet us at our office in Madhapur, close to HITEC City, or work with us entirely online — including NRI and foreign founders setting up an Indian company. Read our guides to the <a href=\"/articles/private-limited-company-registration-process-documents/\">registration process and documents</a>, the <a href=\"/articles/company-incorporation-dos-and-donts/\">dos and don'ts of incorporation</a> and <a href=\"/articles/private-limited-company-vs-llp/\">private limited company vs LLP</a>.",
@@ -248,6 +250,7 @@ SERVICES = [
     "faq": [
       ("How long does company incorporation take in Hyderabad?", "Usually one to two weeks once the documents and digital signatures are ready, subject to name approval and processing by the MCA."),
       ("What documents are needed to incorporate a company?", "For each director and shareholder: PAN, proof of identity, a recent address proof and a photograph. For the registered office: a recent utility bill, a no-objection letter from the owner and the rent agreement if the premises are rented."),
+      ("How much does company incorporation cost in Hyderabad?", "Our fees for company incorporation start at ₹8,000, for a one person company. The fixed fee for a private limited company or LLP depends on the number of directors and shareholders (or partners), the authorised capital (which decides the stamp duty) and any add-ons such as GST registration or a trademark application. We confirm it in writing before we start, so there are no surprises."),
       ("Is there a minimum capital to register a private limited company?", "No. There is no minimum paid-up capital, and MCA fees are waived for authorised capital up to ₹15 lakh. Stamp duty on the MoA and AoA still applies."),
       ("Should I register a private limited company, an LLP or an OPC?", "A private limited company suits businesses that plan to raise equity or issue ESOPs. An LLP has lighter compliance and suits professional and closely held businesses. A one person company suits a single founder. We recommend a structure after understanding your plans — see our comparison of <a href=\"/articles/private-limited-company-vs-llp/\">private limited company vs LLP</a>."),
       ("Can NRIs or foreign nationals incorporate a company in India?", "Yes. At least one director must be resident in India, documents of foreign founders must be notarised or apostilled as required, and foreign investment must be reported to the RBI after shares are allotted. We handle the incorporation and the related filings."),
@@ -257,7 +260,7 @@ SERVICES = [
       "overline": "START YOUR COMPANY",
       "heading": "Get your company incorporated",
       "sub": "Tell us a little about your business. A partner will usually call you back within one working day with the structure we recommend, the documents needed and a fixed fee quote.",
-      "points": ["Free first consultation on the right structure", "Fixed fee, quoted upfront", "One firm for incorporation, tax and compliance"],
+      "points": ["Free first consultation on the right structure", "Incorporation from ₹8,000 — fixed fee, quoted upfront", "One firm for incorporation, tax and compliance"],
       "select_label": "Type of entity",
       "select_name": "entity_type",
       "options": ["Private Limited Company", "LLP", "One Person Company (OPC)", "Not sure yet — need advice"],
@@ -543,6 +546,10 @@ def schema(s):
             "url": url,
             "provider": firm,
             "areaServed": [{"@type": "City", "name": "Hyderabad"}] + [{"@type": "Place", "name": a} for a in AREAS[:8]] + [{"@type": "Country", "name": "India"}],
+            **({"offers": {"@type": "Offer", "price": str(s["price"]["value"]), "priceCurrency": "INR",
+                           "description": plain(s["price"]["label"] + " " + s["price"]["amount"]),
+                           "priceSpecification": {"@type": "PriceSpecification", "minPrice": s["price"]["value"], "priceCurrency": "INR"}}}
+               if s.get("price") else {}),
             "hasOfferCatalog": {
                 "@type": "OfferCatalog", "name": plain(s["handle_title"]),
                 "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": plain(h)}} for h in s["handle"]],
@@ -625,6 +632,8 @@ def page(s):
         hero_ctas = (f'<a href="tel:{PHONE_1_TEL}" class="btn btn-brand btn-icon">{ICON_PHONE} Call {PHONE_1}</a>\n'
                      f'        <a href="https://wa.me/919849541701?text={wa_text}" target="_blank" rel="noopener" class="btn btn-outline-white btn-icon">{ICON_WA} WhatsApp Us</a>')
     enquire_href = "#enquire" if form else "/#contact"
+    pr = s.get("price")
+    price_tag = (f'\n      <p class="price-tag">{pr["label"]} <strong>{pr["amount"]}</strong> <span>· {pr["note"]}</span></p>' if pr else "")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -681,7 +690,7 @@ def page(s):
     <div class="container page-hero-body">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">{s["nav"]}</span></nav>
       <h1 class="page-hero-title">{s["h1"]}</h1>
-      <p class="hero-sub">{s["lead"]}</p>
+      <p class="hero-sub">{s["lead"]}</p>{price_tag}
       <div class="hero-ctas">
         {hero_ctas}
       </div>
