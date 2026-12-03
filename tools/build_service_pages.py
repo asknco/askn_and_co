@@ -7,6 +7,7 @@ Page content lives in SERVICES below. After running, also run tools/build_articl
 """
 import json, re
 from pathlib import Path
+from urllib.parse import quote
 
 SITE = Path(__file__).resolve().parent.parent
 BASE = "https://asknandco.com"
@@ -213,42 +214,96 @@ SERVICES = [
     ],
   },
   {
-    "slug": "company-registration-roc-compliance-hyderabad",
-    "nav": "Company Incorporation &amp; ROC",
-    "title": "Company Incorporation &amp; ROC Compliance in Hyderabad | ASKN &amp; Co. LLP",
-    "desc": "Company incorporation and LLP registration in Hyderabad, annual ROC compliances (AOC-4, MGT-7, LLP Form 8 &amp; 11), director KYC and company law services by CAs in Madhapur.",
-    "h1": "Company Incorporation, Registration &amp; ROC Compliances in Hyderabad",
-    "lead": "Incorporation of companies and LLPs and year-round compliance with the Registrar of Companies, Hyderabad — so filings are never missed.",
-    "service_type": "Company incorporation and ROC compliance",
+    "slug": "company-incorporation-hyderabad",
+    "nav": "Company Incorporation",
+    "title": "Company Incorporation in Hyderabad — Pvt Ltd, LLP &amp; OPC | ASKN &amp; Co. LLP",
+    "desc": "Company incorporation in Hyderabad by Chartered Accountants: private limited, LLP and OPC registration with PAN, TAN, bank account and GST, handled end to end.",
+    "h1": "Company Incorporation in Hyderabad — Private Limited, LLP &amp; OPC",
+    "lead": "Register your private limited company, LLP or one person company with Chartered Accountants who also look after your tax, GST and compliance once you are up and running.",
+    "service_type": "Company and LLP incorporation",
+    "wa_message": "Hello ASKN & Co. LLP, I would like to incorporate a company.",
     "intro": [
-      "Starting up in Hyderabad usually means choosing between a private limited company and an LLP, getting the name approved and incorporating through the MCA portal. ASKN &amp; Co. LLP advises on the right structure, prepares the documents and handles incorporation from start to finish. Read our guides to the <a href=\"/articles/private-limited-company-registration-process-documents/\">registration process and documents</a> and the <a href=\"/articles/company-incorporation-dos-and-donts/\">dos and don'ts of incorporation</a>.",
-      "After incorporation, compliance never stops: board meetings, the AGM, annual returns, financial statement filings and director KYC. Late filings attract additional fees of ₹100 per day per form and can lead to director disqualification, so we run a compliance calendar for every client and file well before due dates.",
+      "Incorporating a company is quick on paper — a few online forms with the Ministry of Corporate Affairs. The decisions made at incorporation are what matter: the right structure, a name that will not clash with an existing trademark, the shareholding between founders, the authorised capital and a clear objects clause. These are expensive to change later. ASKN &amp; Co. LLP advises on each of them before filing, prepares the documents and handles the entire process through SPICe+ or FiLLiP. Once your documents are ready, incorporation is usually completed within one to two weeks.",
+      "Most online incorporation services stop at the certificate. We do not. The first board meeting, the first auditor, share certificates, INC-20A, GST and professional tax registration, accounting and annual ROC compliance are all handled by the same partner-led team from day one. Founders can meet us at our office in Madhapur, close to HITEC City, or work with us entirely online — including NRI and foreign founders setting up an Indian company. Read our guides to the <a href=\"/articles/private-limited-company-registration-process-documents/\">registration process and documents</a>, the <a href=\"/articles/company-incorporation-dos-and-donts/\">dos and don'ts of incorporation</a> and <a href=\"/articles/private-limited-company-vs-llp/\">private limited company vs LLP</a>.",
     ],
-    "handle_title": "Company law services",
+    "handle_title": "What's included",
     "handle": [
-      "Private limited, OPC and LLP incorporation (SPICe+ / FiLLiP)",
-      "Startup India / DPIIT recognition",
+      "Advice on the right structure — private limited, LLP or OPC",
+      "Name search, trademark check and name reservation",
+      "Digital signatures (DSC) and DIN for directors",
+      "Drafting of the MoA and AoA, or the LLP agreement",
+      "SPICe+ / FiLLiP filing with the MCA",
+      "Certificate of incorporation with PAN and TAN",
+      "Support with opening the company's bank account",
+      "GST, professional tax and Udyam registration",
+      "First board meeting, share certificates and INC-20A",
+      "Incorporation for NRI and foreign founders and Indian subsidiaries",
+    ],
+    "steps": [
+      ("Consult", "A free first call on your plans, to recommend the structure, capital and shareholding, with a fixed fee quote."),
+      ("Collect documents", "A short checklist for each founder and the registered office, and digital signatures arranged."),
+      ("File", "Name approval, the MoA and AoA or LLP agreement, and the incorporation application filed with the MCA."),
+      ("Set up", "Certificate of incorporation, PAN and TAN, bank account, GST and the first compliances completed."),
+    ],
+    "faq": [
+      ("How long does company incorporation take in Hyderabad?", "Usually one to two weeks once the documents and digital signatures are ready, subject to name approval and processing by the MCA."),
+      ("What documents are needed to incorporate a company?", "For each director and shareholder: PAN, proof of identity, a recent address proof and a photograph. For the registered office: a recent utility bill, a no-objection letter from the owner and the rent agreement if the premises are rented."),
+      ("Is there a minimum capital to register a private limited company?", "No. There is no minimum paid-up capital, and MCA fees are waived for authorised capital up to ₹15 lakh. Stamp duty on the MoA and AoA still applies."),
+      ("Should I register a private limited company, an LLP or an OPC?", "A private limited company suits businesses that plan to raise equity or issue ESOPs. An LLP has lighter compliance and suits professional and closely held businesses. A one person company suits a single founder. We recommend a structure after understanding your plans — see our comparison of <a href=\"/articles/private-limited-company-vs-llp/\">private limited company vs LLP</a>."),
+      ("Can NRIs or foreign nationals incorporate a company in India?", "Yes. At least one director must be resident in India, documents of foreign founders must be notarised or apostilled as required, and foreign investment must be reported to the RBI after shares are allotted. We handle the incorporation and the related filings."),
+      ("Do I need to visit your office to incorporate a company?", "No. The entire process is online. Founders in Hyderabad are welcome to meet us at our Madhapur office."),
+    ],
+    "lead_form": {
+      "overline": "START YOUR COMPANY",
+      "heading": "Get your company incorporated",
+      "sub": "Tell us a little about your business. A partner will usually call you back within one working day with the structure we recommend, the documents needed and a fixed fee quote.",
+      "points": ["Free first consultation on the right structure", "Fixed fee, quoted upfront", "One firm for incorporation, tax and compliance"],
+      "select_label": "Type of entity",
+      "select_name": "entity_type",
+      "options": ["Private Limited Company", "LLP", "One Person Company (OPC)", "Not sure yet — need advice"],
+      "service": "Company Incorporation",
+      "subject": "New company incorporation enquiry — asknandco.com",
+      "button": "Request a call back",
+      "note": "We use your details only to respond to this enquiry.",
+    },
+  },
+  {
+    "slug": "company-registration-roc-compliance-hyderabad",
+    "nav": "ROC Compliance",
+    "title": "ROC Compliance &amp; Company Law Services in Hyderabad | ASKN &amp; Co. LLP",
+    "desc": "Annual ROC compliances for companies and LLPs in Hyderabad: AOC-4, MGT-7, LLP Form 8 &amp; 11, board and AGM records, director changes and closures, by CAs in Madhapur.",
+    "h1": "ROC Compliance &amp; Company Law Services in Hyderabad",
+    "lead": "Year-round compliance with the Registrar of Companies for private limited companies and LLPs — so filings are never missed and directors are never at risk.",
+    "service_type": "ROC compliance and company law",
+    "intro": [
+      "Once a company or LLP is incorporated, compliance never stops: board meetings, the AGM, annual returns, financial statement filings, director KYC and event-based filings whenever directors, shareholding, capital or the registered office change. Late filings attract additional fees of ₹100 per day per form, and continued default can disqualify directors and lead to the company being struck off. ASKN &amp; Co. LLP runs a compliance calendar for every client and files well before the due dates.",
+      "We also help companies that have fallen behind — preparing and filing pending returns, regularising past defaults and, where the business has stopped, closing the company or LLP. Starting a new business? See our <a href=\"/services/company-incorporation-hyderabad/\">company incorporation</a> service. Read our <a href=\"/articles/private-company-annual-compliance-calendar/\">annual compliance calendar</a> and <a href=\"/articles/post-incorporation-compliance-checklist/\">post-incorporation checklist</a>.",
+    ],
+    "handle_title": "ROC compliance services",
+    "handle": [
       "Annual filings — AOC-4, MGT-7 / MGT-7A",
       "LLP annual filings — Form 8 and Form 11",
+      "Board and AGM notices, minutes and statutory registers",
       "DIR-3 KYC and director appointments or resignations",
-      "Board and AGM minutes and statutory registers",
       "Share allotments, transfers and ESOP schemes",
-      "Changes to registered office, capital and MOA / AOA",
+      "Changes to registered office, capital and MoA / AoA",
+      "DPT-3, MSME-1 and other periodic returns",
       "FEMA filings for foreign investment",
+      "Regularising past defaults and pending filings",
       "Strike-off and closure of companies and LLPs",
     ],
     "steps": [
-      ("Choose the structure", "We compare company, LLP and other options for tax, funding and compliance."),
-      ("Incorporate", "Name approval, DSCs, documents and filing on the MCA portal."),
-      ("Set up compliance", "PAN, TAN, bank account, GST and statutory registers in place from day one."),
-      ("Stay compliant", "An annual calendar of meetings and ROC filings, handled on time."),
+      ("Review", "We check the company's filing history and records and list any gaps or defaults."),
+      ("Calendar", "An annual compliance calendar is set for meetings, returns and event-based filings."),
+      ("Prepare", "Board and AGM documents, financial statements and forms are prepared and reviewed by a partner."),
+      ("File", "Every form is filed before its due date, with confirmations kept in your records."),
     ],
     "faq": [
-      ("How long does it take to register a company in Hyderabad?", "Once documents and digital signatures are ready, incorporation is usually completed within one to two weeks, subject to name approval and processing by the MCA."),
-      ("Should I register a private limited company or an LLP?", "A private limited company suits businesses that plan to raise equity investment or issue ESOPs. An LLP has lighter compliance and suits professional and closely held businesses. We will recommend a structure based on your plans."),
-      ("What must a company do after it is incorporated?", "Within the first 30 to 180 days it must hold its first board meeting, appoint its first auditor, issue share certificates, receive the subscription money and file INC-20A, and obtain the tax registrations it needs. See our <a href=\"/articles/post-incorporation-compliance-checklist/\">post-incorporation compliance checklist</a>."),
-      ("Can I use my home address as the registered office?", "Yes. A residential address can be the registered office with a recent utility bill and a no-objection letter from the owner."),
+      ("What are the annual ROC compliances for a private limited company?", "At a minimum: board meetings through the year, the AGM, filing financial statements in AOC-4 and the annual return in MGT-7 or MGT-7A, and returns such as DPT-3 and MSME-1 where applicable, along with director KYC."),
+      ("What is the due date for AOC-4 and MGT-7?", "AOC-4 is due within 30 days of the AGM and MGT-7 or MGT-7A within 60 days. For an AGM on 30 September, that is 30 October and 29 November."),
       ("What happens if annual ROC filings are late?", "Additional fees of ₹100 per day apply to each late form, and continued non-filing can lead to directors being disqualified and the company being struck off. We can also help regularise past defaults."),
+      ("What are the annual filings for an LLP?", "Form 11 (annual return) and Form 8 (statement of account and solvency) every year, in addition to the income tax return and an audit where the LLP's turnover or contribution exceeds the limits."),
+      ("Can you close a company or LLP that is no longer operating?", "Yes. We prepare the accounts and filings needed and apply for strike-off, after confirming there are no pending liabilities or compliance defaults that would block closure."),
     ],
   },
   {
@@ -512,6 +567,39 @@ def schema(s):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=2, ensure_ascii=False)
 
 
+def lead_section(s):
+    """Short call-back form placed high on the page; posts to the same Formspree form as the homepage."""
+    f = s["lead_form"]
+    url = f"{BASE}/services/{s['slug']}/"
+    points = "".join(f"<li>{x}</li>" for x in f["points"])
+    options = "".join(f"<option>{o}</option>" for o in f["options"])
+    return f"""
+  <!-- ═══════════════ ENQUIRY ═══════════════ -->
+  <section class="section section--light" id="enquire">
+    <div class="container lead-layout">
+      <div class="lead-text">
+        <p class="section-overline">{f["overline"]}</p>
+        <h2 class="section-title">{f["heading"]}</h2>
+        <div class="brand-rule"></div>
+        <p>{f["sub"]}</p>
+        <ul class="check-list">{points}</ul>
+      </div>
+      <form id="contactForm" class="grid-form lead-card" action="https://formspree.io/f/xdoqbnpa" method="POST">
+        <input type="hidden" name="service" value="{f["service"]}">
+        <input type="hidden" name="_subject" value="{f["subject"]}">
+        <input type="hidden" name="page" value="{url}">
+        <div class="field"><label for="lName">Full name *</label><input type="text" id="lName" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="lPhone">Phone / WhatsApp *</label><input type="tel" id="lPhone" name="phone" autocomplete="tel" required></div>
+        <div class="field full-span"><label for="lEmail">Email</label><input type="email" id="lEmail" name="email" autocomplete="email"></div>
+        <div class="field full-span"><label for="lType">{f["select_label"]}</label><select id="lType" name="{f["select_name"]}"><option value="">Select...</option>{options}</select></div>
+        <div class="field full-span"><label for="lMsg">Tell us briefly about your business</label><textarea id="lMsg" name="message" rows="3"></textarea></div>
+        <div class="full-span"><button type="submit" class="btn btn-brand">{f["button"]}</button><p class="lead-note">{f["note"]}</p></div>
+      </form>
+    </div>
+  </section>
+"""
+
+
 def page(s):
     url = f"{BASE}/services/{s['slug']}/"
     og_title = s["title"].split(" | ")[0]
@@ -526,7 +614,17 @@ def page(s):
         f'        <a class="related-link" href="/services/{o["slug"]}/">{o["nav"]} <span aria-hidden="true">&rarr;</span></a>'
         for o in SERVICES if o is not s)
     areas = ", ".join(AREAS)
-    wa_text = "Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20" + re.sub(r"\s+", "%20", plain(s["nav"]).replace("&", "and")) + "."
+    wa_text = (quote(s["wa_message"]) if s.get("wa_message") else
+               "Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20" + re.sub(r"\s+", "%20", plain(s["nav"]).replace("&", "and")) + ".")
+    form = s.get("lead_form")
+    if form:
+        hero_ctas = (f'<a href="#enquire" class="btn btn-brand">{form["button"]}</a>\n'
+                     f'        <a href="tel:{PHONE_1_TEL}" class="btn btn-outline-white btn-icon">{ICON_PHONE} Call {PHONE_1}</a>\n'
+                     f'        <a href="https://wa.me/919849541701?text={wa_text}" target="_blank" rel="noopener" class="btn btn-outline-white btn-icon">{ICON_WA} WhatsApp Us</a>')
+    else:
+        hero_ctas = (f'<a href="tel:{PHONE_1_TEL}" class="btn btn-brand btn-icon">{ICON_PHONE} Call {PHONE_1}</a>\n'
+                     f'        <a href="https://wa.me/919849541701?text={wa_text}" target="_blank" rel="noopener" class="btn btn-outline-white btn-icon">{ICON_WA} WhatsApp Us</a>')
+    enquire_href = "#enquire" if form else "/#contact"
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -585,8 +683,7 @@ def page(s):
       <h1 class="page-hero-title">{s["h1"]}</h1>
       <p class="hero-sub">{s["lead"]}</p>
       <div class="hero-ctas">
-        <a href="tel:{PHONE_1_TEL}" class="btn btn-brand btn-icon">{ICON_PHONE} Call {PHONE_1}</a>
-        <a href="https://wa.me/919849541701?text={wa_text}" target="_blank" rel="noopener" class="btn btn-outline-white btn-icon">{ICON_WA} WhatsApp Us</a>
+        {hero_ctas}
       </div>
     </div>
   </header>
@@ -607,7 +704,7 @@ def page(s):
       </aside>
     </div>
   </section>
-
+{lead_section(s) if form else ""}
   <!-- ═══════════════ PROCESS ═══════════════ -->
   <section class="section section--light">
     <div class="container">
@@ -659,7 +756,7 @@ def page(s):
       <p class="lit-sub">Share your notice, order or requirement and we will tell you what it involves and the next steps.</p>
       <div class="hero-ctas" style="margin-top:2rem">
         <a href="tel:{PHONE_1_TEL}" class="btn btn-brand btn-icon">{ICON_PHONE} {PHONE_1}</a>
-        <a href="/#contact" class="btn btn-outline-white">Send an Enquiry</a>
+        <a href="{enquire_href}" class="btn btn-outline-white">Send an Enquiry</a>
       </div>
     </div>
   </section>

@@ -95,4 +95,4 @@ Yes, subject to conditions under company law, and tax neutrality depends on meet
 
 ## How we help
 
-ASKN & Co. LLP advises founders on the right structure and handles registration and compliance for both companies and LLPs. Read our [company incorporation dos and don'ts](/articles/company-incorporation-dos-and-donts/) or see our [company registration and ROC compliance](/services/company-registration-roc-compliance-hyderabad/) service.
+ASKN & Co. LLP advises founders on the right structure and handles registration and compliance for both companies and LLPs. Read our [company incorporation dos and don'ts](/articles/company-incorporation-dos-and-donts/) or see our [company incorporation](/services/company-incorporation-hyderabad/) and [ROC compliance](/services/company-registration-roc-compliance-hyderabad/) service.

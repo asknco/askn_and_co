@@ -67,4 +67,4 @@ Only if turnover crosses the applicable threshold or the business falls in a com
 
 ## How we help
 
-ASKN & Co. LLP sets up new companies with a compliance calendar from the day they are incorporated, prepares board minutes and registers, files INC-20A and all ROC forms, and handles tax registrations, accounting and the first audit. See our [company registration and ROC compliance](/services/company-registration-roc-compliance-hyderabad/) service, or start with our guide to [company incorporation dos and don'ts](/articles/company-incorporation-dos-and-donts/).
+ASKN & Co. LLP sets up new companies with a compliance calendar from the day they are incorporated, prepares board minutes and registers, files INC-20A and all ROC forms, and handles tax registrations, accounting and the first audit. See our [company incorporation](/services/company-incorporation-hyderabad/) and [ROC compliance](/services/company-registration-roc-compliance-hyderabad/) service, or start with our guide to [company incorporation dos and don'ts](/articles/company-incorporation-dos-and-donts/).

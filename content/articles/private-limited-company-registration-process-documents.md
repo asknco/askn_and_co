@@ -62,7 +62,7 @@ We give founders a single fixed quote after understanding the shareholding and c
 
 Incorporation is the start of the company's compliance, not the end. Within the first 180 days the company must hold its first board meeting, appoint its first auditor, issue share certificates, receive the subscription money and file INC-20A. Read our [post-incorporation compliance checklist](/articles/post-incorporation-compliance-checklist/) and the common mistakes in [company incorporation dos and don'ts](/articles/company-incorporation-dos-and-donts/).
 
-ASKN & Co. LLP, Chartered Accountants in Madhapur, Hyderabad, handles [company registration and ROC compliance](/services/company-registration-roc-compliance-hyderabad/) from start to finish.
+ASKN & Co. LLP, Chartered Accountants in Madhapur, Hyderabad, handles [company incorporation](/services/company-incorporation-hyderabad/) from start to finish.
 
 ## Frequently asked questions
 

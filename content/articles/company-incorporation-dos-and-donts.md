@@ -84,4 +84,4 @@ Yes. A residential address can be the registered office, with a recent utility b
 
 ## How we help
 
-ASKN & Co. LLP handles [company registration and ROC compliance](/services/company-registration-roc-compliance-hyderabad/) for founders in Hyderabad and across India — from choosing the structure and drafting the MoA and AoA to filing, bank account, tax registrations and the first year's compliance. Read our step-by-step guide to the [private limited company registration process and documents](/articles/private-limited-company-registration-process-documents/).
+ASKN & Co. LLP handles [company incorporation](/services/company-incorporation-hyderabad/) for founders in Hyderabad and across India — from choosing the structure and drafting the MoA and AoA to filing, bank account, tax registrations and the first year's compliance. Read our step-by-step guide to the [private limited company registration process and documents](/articles/private-limited-company-registration-process-documents/).
