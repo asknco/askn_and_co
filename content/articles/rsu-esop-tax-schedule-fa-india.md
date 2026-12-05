@@ -3,6 +3,7 @@ title: RSUs and ESOPs: Tax and Schedule FA Reporting for IT Employees in India
 seo_title: RSU & ESOP Tax in India: Schedule FA Guide for Employees
 description: How foreign RSUs and ESOPs are taxed in India: perquisite at vesting, capital gains on sale, dividends, Form 67 tax credit and Schedule FA reporting.
 date: 2026-05-12
+updated: 2026-12-05
 category: Income Tax
 author: CA Srivatsav Aellanki
 ---
@@ -44,7 +45,7 @@ Taxpayers with foreign assets cannot use ITR-1; they must file ITR-2 (or ITR-3 i
 
 ## Why it matters
 
-Non-disclosure of foreign assets falls under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, which carries a penalty of up to ₹10 lakh for each year of non-disclosure, apart from tax and penalty on any undisclosed income. Limited relief applies for small amounts of movable assets, but the safest course is always to report every foreign asset accurately. The department receives information on foreign accounts from other countries under automatic exchange of information.
+Non-disclosure of foreign assets falls under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, which carries a penalty of up to ₹10 lakh for each year of non-disclosure, apart from tax and penalty on any undisclosed income. Limited relief applies for small amounts of movable assets, but the safest course is always to report every foreign asset accurately. The department receives information on foreign accounts from other countries under automatic exchange of information. If foreign assets were left out of earlier returns, the one-time [FAST-DS 2026 disclosure scheme](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/) is open until 31 December 2026.
 
 ## A checklist for RSU and ESOP holders
 

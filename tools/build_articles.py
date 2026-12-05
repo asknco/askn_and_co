@@ -73,10 +73,21 @@ def inline(text):
 
 
 def markdown_to_html(md):
-    out, para, items, list_tag = [], [], [], None
+    out, para, items, list_tag, rows = [], [], [], None, []
+
+    def cells(row):
+        return [c.strip() for c in row.strip().strip("|").split("|")]
 
     def flush():
-        nonlocal para, items, list_tag
+        nonlocal para, items, list_tag, rows
+        if rows:
+            # GitHub-style table: header row, a |---| separator, then body rows
+            head, body = cells(rows[0]), [cells(r) for r in rows[1:] if not re.match(r"^\|?[\s:|-]+\|?$", r)]
+            th = "".join(f"<th scope=\"col\">{inline(c)}</th>" for c in head)
+            trs = "".join("<tr>" + "".join(
+                (f"<th scope=\"row\">{inline(c)}</th>" if i == 0 else f"<td>{inline(c)}</td>") for i, c in enumerate(r)) + "</tr>" for r in body)
+            out.append(f'<div class="table-wrap"><table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table></div>')
+            rows = []
         if para:
             out.append(f"<p>{inline(' '.join(para))}</p>")
             para = []
@@ -92,6 +103,13 @@ def markdown_to_html(md):
         heading = re.match(r"^(#{2,4})\s+(.*)", line)
         bullet = re.match(r"^[-*]\s+(.*)", line)
         number = re.match(r"^\d+[.)]\s+(.*)", line)
+        if line.startswith("|"):
+            if not rows:
+                flush()
+            rows.append(line)
+            continue
+        if rows:
+            flush()
         if heading:
             flush()
             level = len(heading.group(1))
