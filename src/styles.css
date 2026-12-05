@@ -722,6 +722,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .start-band-inner { flex-direction: column; align-items: flex-start; }
 }
 
+/* ═══════════════ FAST-DS 2026 BAND (homepage, time-limited) ═══════════════ */
+.fastds-band { background: var(--color-primary); padding: 1.75rem 0; border-top: 3px solid var(--color-gold); }
+.fastds-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.fastds-text p { margin: 0; color: rgba(255, 255, 255, 0.86); font-size: 1.02rem; line-height: 1.6; }
+.fastds-text strong { color: var(--color-text-inverse); }
+.fastds-text .fastds-chip { display: inline-block; margin-bottom: 0.6rem; padding: 0.2rem 0.75rem; border-radius: 999px; background: var(--color-gold); color: #1a1a1a; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.fastds-actions { display: flex; gap: 0.75rem; flex-shrink: 0; }
+@media (max-width: 900px) {
+  .fastds-inner { flex-direction: column; align-items: flex-start; }
+  .fastds-actions { flex-wrap: wrap; }
+}
+
 /* ═══════════════ PRICE TAG (service hero) ═══════════════ */
 .price-tag { display: inline-block; margin: 0 0 1.75rem; padding: 0.6rem 1rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 4px; background: rgba(255,255,255,0.08); color: #fff; font-size: 1rem; }
 .price-tag strong { font-size: 1.25rem; margin-left: 0.15rem; }

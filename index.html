@@ -489,6 +489,28 @@
     </div>
   </section>
 
+  <!-- ═══════════════ FAST-DS 2026 (time-limited; hides itself after 31 Dec 2026) ═══════════════ -->
+  <section class="fastds-band" id="fast-ds" data-ends="2026-12-31T23:59:59+05:30" aria-label="FAST-DS 2026 foreign asset disclosure scheme">
+    <div class="container fastds-inner">
+      <div class="fastds-text">
+        <p class="fastds-chip">Last date 31 December 2026<span class="fastds-days"></span></p>
+        <p><strong>Foreign assets or foreign income not shown in your ITR?</strong> The one-time FAST-DS 2026 scheme lets you declare them for a ₹1 lakh fee, or 60% where income was never taxed, with immunity from Black Money Act penalty and prosecution. Students, IT employees with RSUs and returning NRIs, talk to us before the window closes.</p>
+      </div>
+      <div class="fastds-actions">
+        <a href="/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/" class="btn btn-outline-white">Read the FAST-DS guide &rarr;</a>
+        <a href="https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration." class="btn btn-brand" target="_blank" rel="noopener">WhatsApp a CA</a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var band = document.getElementById("fast-ds");
+        var left = Math.ceil((new Date(band.dataset.ends) - new Date()) / 86400000);
+        if (left <= 0) { band.remove(); return; }
+        band.querySelector(".fastds-days").textContent = " · " + (left === 1 ? "last day" : left + " days left");
+      })();
+    </script>
+  </section>
+
   <!-- ═══════════════ START A COMPANY ═══════════════ -->
   <section class="start-band">
     <div class="container start-band-inner">
