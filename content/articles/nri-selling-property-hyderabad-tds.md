@@ -3,6 +3,7 @@ title: NRI Selling Property in Hyderabad: TDS, Capital Gains and Lower Deduction
 seo_title: NRI Selling Property in Hyderabad: TDS & Capital Gains
 description: NRIs selling property in Hyderabad: buyer's TDS under section 195, capital gains tax, lower deduction certificate, exemptions and repatriation.
 date: 2026-06-16
+updated: 2026-12-07
 category: NRI Taxation
 author: CA Srivatsav Aellanki
 ---
@@ -15,7 +16,7 @@ When the seller is a non-resident, the buyer must deduct tax under section 195 â
 
 - TDS applies to the **capital gain**, but in practice buyers deduct on the **full sale price** unless the seller produces a lower deduction certificate, because the buyer cannot verify the gain.
 - The rate is the capital gains tax rate plus surcharge and cess â€” for long-term gains, 12.5% plus surcharge and cess; for short-term gains, 30% plus surcharge and cess.
-- The buyer needs a **TAN**, deposits the TDS, files a quarterly TDS return in Form 27Q and issues Form 16A to the seller. Form 26QB, used for purchases from residents, is not the right form.
+- **From 1 October 2026, a resident individual or HUF buyer does not need a TAN.** They deposit and report the TDS against their own PAN in Form 141 (Schedule E), under section 393(2) of the Income-tax Act, 2025 (old section 195). Other buyers, such as companies, and all purchases before that date, need a **TAN** and a quarterly TDS return (Form 27Q, now Form 144), with a TDS certificate to the seller. See our guide to [capital gains and TDS on property sales](/articles/capital-gains-property-sale-tds-194ia-393/).
 - If the NRI seller does not have a PAN, TDS applies at a higher rate. Get a PAN well before the sale.
 
 ## Capital gains tax
@@ -51,7 +52,7 @@ Sale proceeds are credited to the NRI's NRO account in India. Funds can be remit
 1. Make sure you have a PAN and that your name matches the property documents.
 2. Compute the capital gain and decide on any exemption.
 3. Apply for a lower deduction certificate before the sale.
-4. Ensure the buyer has a TAN and understands section 195 TDS.
+4. Ensure the buyer understands non-resident TDS (section 195, now section 393(2)) and, if they are not an individual or HUF, has a TAN.
 5. File the return for the year and complete Form 15CA/15CB to repatriate.
 
 ## Frequently asked questions
@@ -66,7 +67,7 @@ By applying for a lower or nil deduction certificate under section 197 in Form 1
 
 ### Does the buyer need a TAN to buy property from an NRI?
 
-Yes. The buyer must obtain a TAN, deposit the TDS, file Form 27Q and issue Form 16A. Form 26QB applies only to purchases from residents.
+Not always. From 1 October 2026, a resident individual or HUF buyer can deposit and report the TDS using their own PAN in Form 141 (Schedule E). Other buyers, and purchases before that date, need a TAN and must file a quarterly TDS return.
 
 ### How much can an NRI repatriate after selling property in India?
 
