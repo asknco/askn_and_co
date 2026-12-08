@@ -751,6 +751,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .fastds-bar-cta { width: 100%; }
 }
 
+/* ═══════════════ WHATSAPP ENQUIRY CARD (service pages without a form) ═══════════════ */
+.wa-card { display: flex; flex-direction: column; align-items: stretch; gap: 0.9rem; }
+.wa-card h3 { margin: 0; font-size: 1.5rem; color: var(--color-text); }
+.wa-card p { margin: 0; }
+.wa-card .btn { justify-content: center; }
+.wa-card .wa-card-btn { background: #25d366; border-color: #25d366; color: #fff; font-size: 1.05rem; padding-top: 1rem; padding-bottom: 1rem; }
+.wa-card .wa-card-btn:hover { background: #1ebe5b; border-color: #1ebe5b; }
+.wa-card .lead-note a { color: var(--color-accent); text-decoration: underline; }
+
 /* ═══════════════ PRICE TAG (service hero) ═══════════════ */
 .price-tag { display: inline-block; margin: 0 0 1.75rem; padding: 0.6rem 1rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 4px; background: rgba(255,255,255,0.08); color: #fff; font-size: 1rem; }
 .price-tag strong { font-size: 1.25rem; margin-left: 0.15rem; }

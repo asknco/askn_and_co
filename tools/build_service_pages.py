@@ -66,16 +66,14 @@ SERVICES = [
     "lead_form": {
       "overline": "FAST-DS 2026 · CLOSES 31 DECEMBER",
       "heading": "Check if FAST-DS applies to you",
-      "sub": "Tell us briefly what you hold abroad. A Chartered Accountant will usually call you back within one working day to confirm whether you need the scheme, which route applies and what it will cost.",
+      "sub": "Send us a WhatsApp message with what you hold abroad — shares, RSUs, bank or retirement accounts, property or income — and since when. A Chartered Accountant will reply, usually the same working day, to confirm whether you need the scheme, which route applies and what it will cost.",
       "points": ["Eligibility and route checked before anything is filed", "Valuation under the scheme rules, done right the first time", "Form 1 filed before 31 December 2026, then tracked to the Form 4 certificate"],
-      "select_label": "What do you hold abroad?",
-      "select_name": "foreign_asset_type",
-      "options": ["RSUs / ESOPs / foreign shares", "Foreign bank or brokerage account", "Foreign retirement account (401(k), pension)", "Property abroad", "Foreign income not taxed in India", "I received a notice or message from the department", "Not sure — need advice"],
-      "msg_label": "Anything else we should know? (optional)",
-      "service": "FAST-DS 2026 Foreign Asset Disclosure",
-      "subject": "New FAST-DS 2026 enquiry — asknandco.com",
-      "button": "Check my eligibility",
-      "note": "We use your details only to respond to this enquiry. Everything you share is confidential.",
+      "whatsapp_only": True,
+      "wa_text": "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: ",
+      "card_title": "Message a Chartered Accountant on WhatsApp",
+      "card_sub": "Tap the button, add a line about what you hold abroad, and send. You can also call us directly.",
+      "button": "WhatsApp a CA",
+      "note": "Prefer email? Write to <a href=\"mailto:office@asknca.com\">office@asknca.com</a>. Everything you share is confidential.",
     },
   },
   {
@@ -691,6 +689,29 @@ def lead_section(s):
     f = s["lead_form"]
     url = f"{BASE}/services/{s['slug']}/"
     points = "".join(f"<li>{x}</li>" for x in f["points"])
+    if f.get("whatsapp_only"):
+        wa = f"https://wa.me/919849541701?text={quote(f['wa_text'])}"
+        return f"""
+  <!-- ═══════════════ ENQUIRY (WhatsApp) ═══════════════ -->
+  <section class="section section--light" id="enquire">
+    <div class="container lead-layout">
+      <div class="lead-text">
+        <p class="section-overline">{f["overline"]}</p>
+        <h2 class="section-title">{f["heading"]}</h2>
+        <div class="brand-rule"></div>
+        <p>{f["sub"]}</p>
+        <ul class="check-list">{points}</ul>
+      </div>
+      <div class="lead-card wa-card">
+        <h3>{f["card_title"]}</h3>
+        <p>{f["card_sub"]}</p>
+        <a href="{wa}" target="_blank" rel="noopener" class="btn btn-brand btn-icon wa-card-btn">{ICON_WA} {f["button"]}</a>
+        <a href="tel:{PHONE_1_TEL}" class="btn btn-outline-brand btn-icon">{ICON_PHONE} Call {PHONE_1}</a>
+        <p class="lead-note">{f["note"]}</p>
+      </div>
+    </div>
+  </section>
+"""
     options = "".join(f"<option>{o}</option>" for o in f["options"])
     return f"""
   <!-- ═══════════════ ENQUIRY ═══════════════ -->
@@ -736,7 +757,11 @@ def page(s):
     wa_text = (quote(s["wa_message"]) if s.get("wa_message") else
                "Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20" + re.sub(r"\s+", "%20", plain(s["nav"]).replace("&", "and")) + ".")
     form = s.get("lead_form")
-    if form:
+    if form and form.get("whatsapp_only"):
+        wa_hero = quote(form["wa_text"])
+        hero_ctas = (f'<a href="https://wa.me/919849541701?text={wa_hero}" target="_blank" rel="noopener" class="btn btn-brand btn-icon">{ICON_WA} {form["button"]}</a>\n'
+                     f'        <a href="tel:{PHONE_1_TEL}" class="btn btn-outline-white btn-icon">{ICON_PHONE} Call {PHONE_1}</a>')
+    elif form:
         hero_ctas = (f'<a href="#enquire" class="btn btn-brand">{form["button"]}</a>\n'
                      f'        <a href="tel:{PHONE_1_TEL}" class="btn btn-outline-white btn-icon">{ICON_PHONE} Call {PHONE_1}</a>\n'
                      f'        <a href="https://wa.me/919849541701?text={wa_text}" target="_blank" rel="noopener" class="btn btn-outline-white btn-icon">{ICON_WA} WhatsApp Us</a>')
