@@ -72,8 +72,8 @@ SERVICES = [
       "wa_text": "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: ",
       "card_title": "Message a Chartered Accountant on WhatsApp",
       "card_sub": "Tap the button, add a line about what you hold abroad, and send. You can also call us directly.",
-      "button": "WhatsApp a CA",
-      "note": "Prefer email? Write to <a href=\"mailto:office@asknca.com\">office@asknca.com</a>. Everything you share is confidential.",
+      "wa_button": "WhatsApp a CA",
+      "wa_note": "Prefer email? Write to <a href=\"mailto:office@asknca.com\">office@asknca.com</a>. Everything you share is confidential.",
     },
   },
   {
@@ -314,7 +314,13 @@ SERVICES = [
     "lead_form": {
       "overline": "START YOUR COMPANY",
       "heading": "Get your company incorporated",
-      "sub": "Tell us a little about your business. A partner will usually call you back within one working day with the structure we recommend, the documents needed and a fixed fee quote.",
+      "sub": "Send us a WhatsApp message about your business — what you do, how many founders and the type of entity you have in mind. A partner will usually reply within one working day with the structure we recommend, the documents needed and a fixed fee quote.",
+      "whatsapp_only": True,
+      "wa_text": "Hello ASKN & Co. LLP, I would like to incorporate a company. Type of entity (Pvt Ltd / LLP / OPC / not sure): ",
+      "card_title": "Message a Chartered Accountant on WhatsApp",
+      "card_sub": "Tap the button, add a line about your business, and send. You can also call us directly.",
+      "wa_button": "WhatsApp us",
+      "wa_note": "Prefer email? Write to <a href=\"mailto:office@asknca.com\">office@asknca.com</a>. We use your details only to respond to your enquiry.",
       "points": ["Free first consultation on the right structure", "Incorporation from ₹8,000 — fixed fee, quoted upfront", "One firm for incorporation, tax and compliance"],
       "select_label": "Type of entity",
       "select_name": "entity_type",
@@ -369,7 +375,13 @@ SERVICES = [
     "lead_form": {
       "overline": "SET UP IN INDIA",
       "heading": "Plan your India entry",
-      "sub": "Tell us about the parent company or your plans. A partner will usually respond within one working day with the right entry route, the documents needed and a fixed fee quote. We work with clients in any time zone by email and video call.",
+      "sub": "Send us a WhatsApp message about the parent company or your plans. A partner will usually respond within one working day with the right entry route, the documents needed and a fixed fee quote. We work with clients in any time zone by WhatsApp, email and video call.",
+      "whatsapp_only": True,
+      "wa_text": "Hello ASKN & Co. LLP, I would like to set up an Indian subsidiary / NRI-owned company. About the parent company / my plans: ",
+      "card_title": "Message a Chartered Accountant on WhatsApp",
+      "card_sub": "Tap the button, add a line about the parent company or your plans, and send. Overseas clients can message us from any country.",
+      "wa_button": "WhatsApp us",
+      "wa_note": "Prefer email? Write to <a href=\"mailto:office@asknca.com\">office@asknca.com</a>. We use your details only to respond to your enquiry.",
       "points": ["FDI route and structure checked before filing", "Apostille checklist for your home country", "One firm for incorporation, RBI filings, tax and transfer pricing"],
       "select_label": "What are you setting up?",
       "select_name": "setup_type",
@@ -705,9 +717,9 @@ def lead_section(s):
       <div class="lead-card wa-card">
         <h3>{f["card_title"]}</h3>
         <p>{f["card_sub"]}</p>
-        <a href="{wa}" target="_blank" rel="noopener" class="btn btn-brand btn-icon wa-card-btn">{ICON_WA} {f["button"]}</a>
+        <a href="{wa}" target="_blank" rel="noopener" class="btn btn-brand btn-icon wa-card-btn">{ICON_WA} {f["wa_button"]}</a>
         <a href="tel:{PHONE_1_TEL}" class="btn btn-outline-brand btn-icon">{ICON_PHONE} Call {PHONE_1}</a>
-        <p class="lead-note">{f["note"]}</p>
+        <p class="lead-note">{f["wa_note"]}</p>
       </div>
     </div>
   </section>
@@ -759,7 +771,7 @@ def page(s):
     form = s.get("lead_form")
     if form and form.get("whatsapp_only"):
         wa_hero = quote(form["wa_text"])
-        hero_ctas = (f'<a href="https://wa.me/919849541701?text={wa_hero}" target="_blank" rel="noopener" class="btn btn-brand btn-icon">{ICON_WA} {form["button"]}</a>\n'
+        hero_ctas = (f'<a href="https://wa.me/919849541701?text={wa_hero}" target="_blank" rel="noopener" class="btn btn-brand btn-icon">{ICON_WA} {form["wa_button"]}</a>\n'
                      f'        <a href="tel:{PHONE_1_TEL}" class="btn btn-outline-white btn-icon">{ICON_PHONE} Call {PHONE_1}</a>')
     elif form:
         hero_ctas = (f'<a href="#enquire" class="btn btn-brand">{form["button"]}</a>\n'

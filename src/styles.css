@@ -760,6 +760,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .wa-card .wa-card-btn:hover { background: #1ebe5b; border-color: #1ebe5b; }
 .wa-card .lead-note a { color: var(--color-accent); text-decoration: underline; }
 
+/* ═══════════════ HOMEPAGE WHATSAPP CONTACT CARD ═══════════════ */
+.contact-wa-card { display: flex; flex-direction: column; gap: 1rem; padding: 2rem; border: 1px solid rgba(255, 255, 255, 0.18); border-radius: 4px; background: rgba(255, 255, 255, 0.04); }
+.contact-wa-card h3 { margin: 0; font-size: 1.6rem; color: var(--color-text-inverse); }
+.contact-wa-card p { margin: 0; color: rgba(255, 255, 255, 0.78); line-height: 1.65; }
+.contact-wa-card .btn { justify-content: center; }
+.contact-wa-card .contact-wa-btn { background: #25d366; border-color: #25d366; color: #fff; font-weight: 600; font-size: 1.05rem; padding-top: 1rem; padding-bottom: 1rem; }
+.contact-wa-card .contact-wa-btn:hover { background: #1ebe5b; border-color: #1ebe5b; }
+.contact-wa-card .contact-wa-note { font-size: 0.9rem; }
+.contact-wa-card .contact-wa-note a { color: var(--color-text-inverse); text-decoration: underline; }
+
 /* ═══════════════ PRICE TAG (service hero) ═══════════════ */
 .price-tag { display: inline-block; margin: 0 0 1.75rem; padding: 0.6rem 1rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 4px; background: rgba(255,255,255,0.08); color: #fff; font-size: 1rem; }
 .price-tag strong { font-size: 1.25rem; margin-left: 0.15rem; }
