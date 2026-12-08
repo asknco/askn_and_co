@@ -22,6 +22,63 @@ AREAS = ["Madhapur", "HITEC City", "Gachibowli", "Kondapur", "Jubilee Hills", "B
 
 SERVICES = [
   {
+    "slug": "fast-ds-2026-foreign-asset-disclosure-hyderabad",
+    "nav": "FAST-DS 2026 Foreign Asset Disclosure",
+    "title": "FAST-DS 2026 Consultant in Hyderabad — Foreign Asset Disclosure | ASKN &amp; Co. LLP",
+    "desc": "Chartered Accountants for FAST-DS 2026 in Hyderabad: eligibility check, valuation, Form 1 filing and payment for foreign assets and income. Last date 31 December 2026.",
+    "h1": "FAST-DS 2026 — Foreign Asset &amp; Income Disclosure, Handled by Chartered Accountants",
+    "lead": "Foreign shares, RSUs, bank accounts or income left out of your past returns? The one-time FAST-DS 2026 scheme closes on 31 December 2026. We check your eligibility, value your assets, file your declaration and see it through to the final certificate.",
+    "hero_note": 'Declarations close <strong>31 December 2026</strong> <span data-countdown="2026-12-31T23:59:59+05:30"></span>',
+    "service_type": "FAST-DS 2026 foreign asset and income disclosure",
+    "wa_message": "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration.",
+    "intro": [
+      "The Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026) gives residents a one-time chance to regularise foreign assets and foreign income that were not reported in their income tax returns. Where the money was already taxed in India, or earned abroad while you were non-resident, and only Schedule FA was missed, the cost is a flat fee of <strong>₹1 lakh</strong> for assets up to ₹5 crore. Where foreign income was never taxed, the cost is <strong>60%</strong> — tax of 30% and an equal additional amount — for assets and income up to ₹1 crore. Both routes give immunity from penalty and prosecution under the Black Money Act, which otherwise carries a penalty of ₹10 lakh for every year of non-disclosure and tax and penalty of up to 120%.",
+      "The scheme is designed for exactly the people we advise every day in Hyderabad: technology employees holding RSUs and ESOPs of a foreign parent, returning NRIs with old bank and retirement accounts abroad, and families of students and professionals who worked overseas. Choosing the wrong route, or valuing a bank account at its balance instead of its total deposits, can make a declaration invalid or far more expensive — and an amount paid under the scheme is never refunded. ASKN &amp; Co. LLP reviews your residential status year by year, lists every foreign asset, values it under the scheme rules as on 31 March 2026, recommends the route, files Form 1 and tracks the order, payment and final certificate. Read our full guide to <a href=\"/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/\">FAST-DS 2026, foreign assets and foreign income</a> and to <a href=\"/articles/rsu-esop-tax-schedule-fa-india/\">RSU and ESOP tax and Schedule FA</a>.",
+    ],
+    "handle_title": "What we handle",
+    "handle": [
+      "Residential status review for every year in question",
+      "Inventory of foreign bank, brokerage, RSU, ESOP and retirement accounts",
+      "Check of what was and was not reported in past returns",
+      "Choice of route — ₹1 lakh fee or 60% — and eligibility limits",
+      "Valuation as on 31 March 2026 under the scheme rules",
+      "Form 1 declaration filed before 31 December 2026",
+      "Tracking of the Form 2 order and payment through ITNS 289",
+      "Form 3 intimation and Form 4 certificate",
+      "Schedule FA, FSI and Form 67 set up correctly for future returns",
+      "Advice where a notice on foreign assets has already been received",
+    ],
+    "steps": [
+      ("Eligibility call", "We confirm whether you need the scheme at all, which route applies, and the documents needed. Many people find a revised or updated return is enough."),
+      ("Collect &amp; value", "Statements for every foreign account and holding are collected, and each asset is valued as on 31 March 2026 under the scheme rules."),
+      ("Declare", "Form 1 is prepared, reviewed with you line by line and filed on the e-filing portal before 31 December 2026."),
+      ("Pay &amp; close", "We check the Form 2 order, guide the payment, file Form 3 and obtain the Form 4 certificate — then keep your future returns compliant."),
+    ],
+    "faq": [
+      ("What is the last date for FAST-DS 2026?", "Declarations in Form 1 must be filed on or before 31 December 2026. Payment is made later, within the time allowed after the department issues its order in Form 2."),
+      ("Who should use FAST-DS 2026?", "Residents who held foreign assets — shares, RSUs, ESOPs, bank or brokerage accounts, retirement accounts or property — or earned foreign income that was not reported in their returns for any year up to 31 March 2026. Technology employees, returning NRIs and families of students who studied or worked abroad are the most common cases."),
+      ("How much does FAST-DS cost?", "A flat fee of ₹1 lakh where the asset (up to ₹5 crore) was bought from income already taxed in India or earned while non-resident, and only Schedule FA reporting was missed. Where foreign income was never taxed, 60% of the value of the asset and income, up to ₹1 crore. Our professional fee is quoted upfront after the eligibility call."),
+      ("Do I need FAST-DS if my foreign assets are small?", "Not always. The ₹10 lakh penalty and prosecution under the Black Money Act do not apply where foreign assets other than immovable property were within ₹20 lakh in total, but the income still has to be taxed and future returns must report the assets. We tell you whether the scheme is worth using in your case."),
+      ("Can NRIs use FAST-DS 2026?", "Yes, if they were resident in India in the year the foreign income arose or the asset was acquired. Returning NRIs who became resident and did not report their overseas accounts are among those the scheme is meant for."),
+      ("I have already received a notice about foreign assets. Can I still declare?", "It depends on the notice and the proceedings. The scheme cannot be used where a Black Money Act assessment for that year is complete, among other exclusions. Contact us with the notice before filing anything."),
+      ("Can you help if I am outside Hyderabad or abroad?", "Yes. The entire process is online. We work with clients across India and overseas by phone, WhatsApp, email and video call."),
+    ],
+    "lead_form": {
+      "overline": "FAST-DS 2026 · CLOSES 31 DECEMBER",
+      "heading": "Check if FAST-DS applies to you",
+      "sub": "Tell us briefly what you hold abroad. A Chartered Accountant will usually call you back within one working day to confirm whether you need the scheme, which route applies and what it will cost.",
+      "points": ["Eligibility and route checked before anything is filed", "Valuation under the scheme rules, done right the first time", "Form 1 filed before 31 December 2026, then tracked to the Form 4 certificate"],
+      "select_label": "What do you hold abroad?",
+      "select_name": "foreign_asset_type",
+      "options": ["RSUs / ESOPs / foreign shares", "Foreign bank or brokerage account", "Foreign retirement account (401(k), pension)", "Property abroad", "Foreign income not taxed in India", "I received a notice or message from the department", "Not sure — need advice"],
+      "msg_label": "Anything else we should know? (optional)",
+      "service": "FAST-DS 2026 Foreign Asset Disclosure",
+      "subject": "New FAST-DS 2026 enquiry — asknandco.com",
+      "button": "Check my eligibility",
+      "note": "We use your details only to respond to this enquiry. Everything you share is confidential.",
+    },
+  },
+  {
     "slug": "income-tax-notice-reply-hyderabad",
     "nav": "Income Tax Notices",
     "title": "Income Tax Notice Reply CA in Hyderabad | ASKN &amp; Co. LLP",
@@ -654,7 +711,7 @@ def lead_section(s):
         <div class="field"><label for="lPhone">Phone / WhatsApp *</label><input type="tel" id="lPhone" name="phone" autocomplete="tel" required></div>
         <div class="field full-span"><label for="lEmail">Email</label><input type="email" id="lEmail" name="email" autocomplete="email"></div>
         <div class="field full-span"><label for="lType">{f["select_label"]}</label><select id="lType" name="{f["select_name"]}"><option value="">Select...</option>{options}</select></div>
-        <div class="field full-span"><label for="lMsg">Tell us briefly about your business</label><textarea id="lMsg" name="message" rows="3"></textarea></div>
+        <div class="field full-span"><label for="lMsg">{f.get("msg_label", "Tell us briefly about your business")}</label><textarea id="lMsg" name="message" rows="3"></textarea></div>
         <div class="full-span"><button type="submit" class="btn btn-brand">{f["button"]}</button><p class="lead-note">{f["note"]}</p></div>
       </form>
     </div>
@@ -689,6 +746,9 @@ def page(s):
     enquire_href = "#enquire" if form else "/#contact"
     pr = s.get("price")
     price_tag = (f'\n      <p class="price-tag">{pr["label"]} <strong>{pr["amount"]}</strong> <span>· {pr["note"]}</span></p>' if pr else "")
+    if s.get("hero_note"):
+        price_tag += f'\n      <p class="price-tag price-tag--deadline">{s["hero_note"]}</p>'
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>

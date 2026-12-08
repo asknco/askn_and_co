@@ -3,11 +3,14 @@ title: FAST-DS 2026: Foreign Assets, Foreign Income and the One-Time Disclosure 
 seo_title: FAST-DS 2026: Foreign Asset Disclosure Scheme, Last Date 31 Dec
 description: FAST-DS 2026 explained: who must report foreign assets and income, the 60% and ₹1 lakh routes, valuation, Forms 1 to 4 and the 31 December 2026 deadline.
 date: 2026-12-05
+updated: 2026-12-08
 category: International Tax
 author: CA Srivatsav Aellanki
 ---
 
 Indian residents are taxed on their income from anywhere in the world, and they must report every foreign asset they hold in their income tax return — even a dormant bank account or a few shares received from an employer abroad. Many people do not know this until a message from the income tax department arrives. To give small taxpayers a clean way out, the Finance Act, 2026 introduced the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It is open only until **31 December 2026**. This guide explains the rules on foreign assets and foreign income, how the scheme works, what it costs and whether you should use it.
+
+> **Not sure whether FAST-DS applies to you?** Declarations close on 31 December 2026. [Check your eligibility with our Chartered Accountants](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) — we confirm the route, value your assets and file Form 1 for you — or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
 ## Who must report foreign assets and foreign income
 
@@ -123,6 +126,8 @@ Example: you file Form 1 on 20 December 2026. Form 2 must be issued by 31 Januar
 - **You may not need the scheme** if your foreign assets other than immovable property were within ₹20 lakh in every year and all foreign income was taxed. A revised or updated return, where the time allows, may be enough.
 - **Get advice first** if you have already received a notice about foreign assets, if your assets are near the ₹1 crore or ₹5 crore limits, or if a foreign property is involved. The choice of route depends on documents, and a wrong declaration cannot be taken back.
 
+> **Want a Chartered Accountant to handle your declaration?** [Check my eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.). The earlier you start, the easier it is to collect foreign statements before the deadline.
+
 ## Common mistakes
 
 - **Forgetting old accounts** — a student account abroad, a retirement account from a previous employer or a small brokerage account.
@@ -163,6 +168,6 @@ No. Amounts paid under the scheme are not refundable in any circumstances.
 
 ## How we help
 
-ASKN & Co. LLP advises residents and returning NRIs in Hyderabad on foreign assets and foreign income — determining residential status, valuing assets under the scheme rules, choosing the right route, filing Forms 1 and 3, and preparing Schedule FA, FSI and Form 67 correctly in future returns. If you have received a notice about foreign assets, see our [income tax notice reply](/services/income-tax-notice-reply-hyderabad/) service. For cross-border tax planning, see our [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [ITR filing](/services/itr-filing-tax-planning-hyderabad/) services. With the 31 December 2026 deadline close, [contact us](/#contact) as early as possible.
+ASKN & Co. LLP handles [FAST-DS 2026 declarations](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) and advises residents and returning NRIs in Hyderabad on foreign assets and foreign income — determining residential status, valuing assets under the scheme rules, choosing the right route, filing Forms 1 and 3, and preparing Schedule FA, FSI and Form 67 correctly in future returns. If you have received a notice about foreign assets, see our [income tax notice reply](/services/income-tax-notice-reply-hyderabad/) service. For cross-border tax planning, see our [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [ITR filing](/services/itr-filing-tax-planning-hyderabad/) services. With the 31 December 2026 deadline close, [contact us](/#contact) as early as possible.
 
 > FAST-DS 2026 is contained in Chapter IV of the Finance Act, 2026. Section references to the Black Money Act are to the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015. From tax year 2026-27, foreign assets are reported under the Income-tax Act, 2025.

@@ -220,6 +220,42 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ─── 8. FAST-DS 2026 reminder (time-limited; removes itself after 31 Dec 2026) ─── */
+  (function () {
+    var ENDS = new Date('2026-12-31T23:59:59+05:30');
+    var LANDING = '/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/';
+    var msLeft = ENDS - new Date();
+    var days = Math.ceil(msLeft / 86400000);
+    var label = days === 1 ? 'last day' : days + ' days left';
+    // Countdown text wherever a page asks for it
+    document.querySelectorAll('[data-countdown]').forEach(function (el) {
+      el.textContent = msLeft > 0 ? '· ' + label : '';
+    });
+    if (msLeft <= 0) return;
+    var path = location.pathname;
+    if (path === '/' || path === '/index.html' || path.indexOf(LANDING) === 0) return;
+    try { if (sessionStorage.getItem('fastdsBarClosed')) return; } catch (e) {}
+    var bar = document.createElement('div');
+    bar.className = 'fastds-bar';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', 'FAST-DS 2026 reminder');
+    bar.innerHTML =
+      '<a class="fastds-bar-link" href="' + LANDING + '#enquire">' +
+        '<span class="fastds-bar-chip">FAST-DS 2026</span>' +
+        '<span class="fastds-bar-text">Foreign assets not in your ITR? Declare by 31 Dec — <strong>' + label + '</strong></span>' +
+        '<span class="fastds-bar-cta">Check eligibility &rarr;</span>' +
+      '</a>' +
+      '<button type="button" class="fastds-bar-close" aria-label="Close reminder">&times;</button>';
+    document.body.appendChild(bar);
+    bar.querySelector('.fastds-bar-close').addEventListener('click', function () {
+      bar.remove();
+      try { sessionStorage.setItem('fastdsBarClosed', '1'); } catch (e) {}
+    });
+    bar.querySelector('.fastds-bar-link').addEventListener('click', function () {
+      if (typeof gtag === 'function') gtag('event', 'fastds_bar_click', { page_path: path });
+    });
+  })();
+
   /* ─── 7. Dynamic Copyright Year ─── */
   const yearEl = document.getElementById('copyrightYear');
   if (yearEl) yearEl.textContent = new Date().getFullYear();

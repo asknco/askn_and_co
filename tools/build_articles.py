@@ -43,6 +43,7 @@ SERVICES = [
     ("gst-consultant-hyderabad", "GST Services"),
     ("statutory-audit-hyderabad", "Audit &amp; Assurance"),
     ("itr-filing-tax-planning-hyderabad", "ITR Filing &amp; Tax Planning"),
+    ("fast-ds-2026-foreign-asset-disclosure-hyderabad", "FAST-DS 2026 Foreign Asset Disclosure"),
     ("company-incorporation-hyderabad", "Company Incorporation"),
     ("foreign-subsidiary-incorporation-hyderabad", "Foreign Subsidiary &amp; NRI Incorporation"),
     ("company-registration-roc-compliance-hyderabad", "ROC Compliance"),
