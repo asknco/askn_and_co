@@ -774,3 +774,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .price-tag { display: inline-block; margin: 0 0 1.75rem; padding: 0.6rem 1rem; border: 1px solid rgba(255,255,255,0.35); border-radius: 4px; background: rgba(255,255,255,0.08); color: #fff; font-size: 1rem; }
 .price-tag strong { font-size: 1.25rem; margin-left: 0.15rem; }
 .price-tag span { opacity: 0.8; font-size: 0.9rem; }
+
+/* FAST-DS header button (injected by app.js until 31 Dec 2026) */
+.nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+.nav-fastds { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.6rem 1.1rem; background: #25d366; color: #fff; border-radius: 3px; font-size: 0.875rem; font-weight: 600; text-decoration: none; white-space: nowrap; transition: background .3s var(--ease); }
+.nav-fastds:hover { background: #1ebe5b; color: #fff; }
+@media (max-width: 1100px) { .nav-fastds { padding: 0.5rem 0.7rem; font-size: 0.8rem; } .nav-fastds-more { display: none; } .nav-actions .nav-cta { padding: 0.5rem 0.9rem; font-size: 0.8rem; } }
+.nav-actions .nav-cta { white-space: nowrap; }
+@media (max-width: 768px) { .nav-actions { margin-left: auto; margin-right: 0.75rem; } .nav-fastds { padding: 0.45rem 0.7rem; font-size: 0.78rem; } }
+@media (max-width: 340px) { .nav-fastds-text { display: none; } .nav-fastds { padding: 0.5rem; } }
+@media (min-width: 769px) and (max-width: 1000px) { .nav-links { gap: 1rem; } .nav-links a { letter-spacing: 0.05em; font-size: 0.72rem; } .nav-logo { font-size: 1.25rem; } .nav-inner { gap: 0.75rem; } .nav-actions .nav-cta { display: none; } }

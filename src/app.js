@@ -233,6 +233,28 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     if (msLeft <= 0) return;
     var path = location.pathname;
+    // Header button: WhatsApp a CA about FAST-DS (every page, incl. the landing page)
+    var navInner = document.querySelector('#navbar .nav-inner');
+    if (navInner && !navInner.querySelector('.nav-fastds')) {
+      var wa = 'https://wa.me/919849541701?text=' + encodeURIComponent('Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: ');
+      var btn = document.createElement('a');
+      btn.className = 'nav-fastds';
+      btn.href = wa;
+      btn.target = '_blank';
+      btn.rel = 'noopener';
+      btn.setAttribute('aria-label', 'WhatsApp a Chartered Accountant about FAST-DS 2026');
+      btn.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500.7.3 1.300.5 1.700.6.7.2 1.400.2 1.900.1.600-.1 1.700-.7 2-1.400.2-.7.2-1.300.2-1.400-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2z"/></svg><span class="nav-fastds-text">FAST-DS<span class="nav-fastds-more"> help</span></span>';
+      btn.addEventListener('click', function () {
+        if (typeof gtag === 'function') gtag('event', 'fastds_header_click', { page_path: location.pathname });
+      });
+      var actions = document.createElement('div');
+      actions.className = 'nav-actions';
+      var cta = navInner.querySelector('.nav-cta');
+      var toggle = navInner.querySelector('.nav-toggle');
+      navInner.insertBefore(actions, cta || toggle);
+      actions.appendChild(btn);
+      if (cta) actions.appendChild(cta);
+    }
     if (path === '/' || path === '/index.html' || path.indexOf(LANDING) === 0) return;
     try { if (sessionStorage.getItem('fastdsBarClosed')) return; } catch (e) {}
     var bar = document.createElement('div');
