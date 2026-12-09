@@ -1,9 +1,9 @@
 ---
 title: FAST-DS 2026: Foreign Assets, Foreign Income and the One-Time Disclosure Scheme Explained
-seo_title: FAST-DS 2026: Foreign Asset Disclosure Scheme, Last Date 31 Dec
+seo_title: FAST-DS 2026: Last Date, Extension, Form 1 and How to File
 description: FAST-DS 2026 explained: who must report foreign assets and income, the 60% and ₹1 lakh routes, valuation, Forms 1 to 4 and the 31 December 2026 deadline.
 date: 2026-12-05
-updated: 2026-12-08
+updated: 2026-12-09
 category: International Tax
 author: CA Srivatsav Aellanki
 ---
@@ -11,6 +11,16 @@ author: CA Srivatsav Aellanki
 Indian residents are taxed on their income from anywhere in the world, and they must report every foreign asset they hold in their income tax return — even a dormant bank account or a few shares received from an employer abroad. Many people do not know this until a message from the income tax department arrives. To give small taxpayers a clean way out, the Finance Act, 2026 introduced the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It is open only until **31 December 2026**. This guide explains the rules on foreign assets and foreign income, how the scheme works, what it costs and whether you should use it.
 
 > **Not sure whether FAST-DS applies to you?** Declarations close on 31 December 2026. [Check your eligibility with our Chartered Accountants](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) — we confirm the route, value your assets and file Form 1 for you — or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
+
+## FAST-DS 2026 in 60 seconds
+
+- **Last date:** 31 December 2026 for Form 1. As of 9 December 2026 we have not seen any extension notified, so plan for 31 December.
+- **Extension?** The rules fix the date. Do not wait for one: foreign bank statements, brokerage records and valuations take time to collect.
+- **Who it is for:** residents (and returning NRIs who were resident when the income arose or the asset was acquired) with foreign assets or income not shown in their return.
+- **Cost:** 60% (30% tax plus an equal additional amount) for undisclosed foreign income or assets up to ₹1 crore, or a fixed ₹1 lakh for assets up to ₹5 crore bought from already-taxed money but not reported in Schedule FA.
+- **What you get:** immunity under the Black Money Act for the declared asset or income, up to 31 March 2026.
+- **Got an email from the Income Tax Department?** It is an automated advisory, not a notice. Read [what the FAST-DS email means and what to do](/articles/fast-ds-email-income-tax-department-foreign-assets-ais/).
+- **Where to file:** the Form 1 on the income tax e-filing portal, verified by DSC or EVC. We prepare and file it for you.
 
 ## Who must report foreign assets and foreign income
 
@@ -165,6 +175,22 @@ Yes. A valid declaration, with the amount paid on time, gives immunity from tax,
 ### Can I get a refund of the amount paid under FAST-DS?
 
 No. Amounts paid under the scheme are not refundable in any circumstances.
+
+### Will the FAST-DS last date of 31 December 2026 be extended?
+
+The rules and the department's own FAQ fix 31 December 2026 as the last date, and no declaration can be filed after it. As of 9 December 2026 we have not seen any extension notified. A date can in principle be changed by notification, but you should not plan around that: if the extension never comes, the scheme is gone. Collect your documents now.
+
+### I received an email from the Income Tax Department about foreign assets. What should I do?
+
+The email is an automated advisory generated from information the department holds. It is not a notice or a demand. Log in to the e-filing portal directly (type the address yourself rather than clicking links in the email), open the Annual Information Statement (AIS) and check **Foreign Assets Information**. Compare it with Schedule FA and Schedule FSI in your past returns. If an asset or income is there but not in your returns, FAST-DS is likely relevant. If the entry is wrong, or you hold nothing abroad, do not file a declaration just to be safe. See [our guide to the FAST-DS email](/articles/fast-ds-email-income-tax-department-foreign-assets-ais/).
+
+### Where do I file Form 1 of FAST-DS 2026?
+
+On the income tax e-filing portal. The department's email describes the path as e-File, then Income Tax Forms, then File Income Tax Forms, then Forms as per other Acts, then the Form 1 for the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. Portal menus can change, so check the current screen. Form 1 is verified by digital signature certificate or electronic verification code.
+
+### Should I file a FAST-DS declaration if I have nothing abroad?
+
+No. The scheme is only for foreign assets or income that were not reported. Filing when you hold nothing, or when everything was correctly reported, only creates a non-refundable payment and avoidable risk. A Chartered Accountant can confirm in a short review whether you have anything to declare.
 
 ## How we help
 
