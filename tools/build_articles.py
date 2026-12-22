@@ -505,6 +505,7 @@ def write_sitemap(articles):
     urls = [(f"{BASE}/", today)]
     for p in sorted((ROOT / "services").glob("*/index.html")):
         urls.append((f"{BASE}/services/{p.parent.name}/", today))
+    urls.append((f"{BASE}/fast-ds-estimator/", today))
     urls.append((f"{BASE}/articles/", articles[0]["date"] if articles else today))
     for a in articles:
         urls.append((a["url"], a.get("updated") or a["date"]))

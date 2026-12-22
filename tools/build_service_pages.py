@@ -590,6 +590,72 @@ ICON_WA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wid
 ICON_PHONE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
 
 
+FASTDS_EXTRA = """
+  <!-- ═══════════════ FAST-DS DETAIL ═══════════════ -->
+  <section class="section section--light fastds-detail">
+    <div class="container">
+      <div class="article-body">
+        <h2 class="section-title">FAST-DS 2026 at a glance</h2>
+        <div class="brand-rule"></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col"></th><th scope="col">Route 1: undisclosed foreign asset or income</th><th scope="col">Route 2: asset reported late, money already taxed</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Who it suits</th><td>Foreign income never taxed in India, or an asset whose source cannot be explained</td><td>Asset bought from income already taxed in India, or earned abroad while non-resident, but not shown in Schedule FA</td></tr>
+            <tr><th scope="row">Ceiling</th><td>Asset value plus income up to ₹1 crore in total</td><td>Asset value up to ₹5 crore in total</td></tr>
+            <tr><th scope="row">What you pay</th><td>30% tax plus an equal additional amount: 60% in all</td><td>A fixed fee of ₹1 lakh</td></tr>
+            <tr><th scope="row">Immunity</th><td>Tax, penalty and prosecution under the Black Money Act</td><td>Penalty and prosecution under the Black Money Act</td></tr>
+          </tbody>
+        </table></div>
+        <p>The ceilings are cut-offs, not slabs. Above them the scheme is not available. Not sure which route fits? Try our <a href="/fast-ds-estimator/">FAST-DS estimator</a> or <a href="#enquire">ask a Chartered Accountant</a>.</p>
+
+        <h2 class="section-title">Key dates</h2>
+        <div class="brand-rule"></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">What</th><th scope="col">When</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Scheme came into force</th><td>16 August 2026</td></tr>
+            <tr><th scope="row">Last date to file Form 1</th><td>31 December 2026</td></tr>
+            <tr><th scope="row">Valuation date for assets</th><td>31 March 2026</td></tr>
+            <tr><th scope="row">Form 2 (order stating the amount)</th><td>Within one month from the end of the month in which you file Form 1</td></tr>
+            <tr><th scope="row">Payment (challan ITNS 289)</th><td>Within two months from the end of the month of Form 2; a further two months with interest at 1% a month</td></tr>
+            <tr><th scope="row">Forms 3 and 4</th><td>Form 3 is your intimation of payment; Form 4 is the department's certificate</td></tr>
+          </tbody>
+        </table></div>
+
+        <h2 class="section-title">Documents we ask for</h2>
+        <div class="brand-rule"></div>
+        <ul class="check-list">
+          <li>PAN, Aadhaar and your income tax e-filing login (or guidance to share access)</li>
+          <li>Past income tax returns and computations for the years involved</li>
+          <li>Foreign bank statements from the date the account was opened up to 31 March 2026 (deposits matter, not just the balance)</li>
+          <li>Brokerage and RSU or ESOP statements, with vesting and exercise records</li>
+          <li>401(k), pension or other retirement account statements</li>
+          <li>For property abroad: the purchase deed and a valuation report as on 31 March 2026</li>
+          <li>Foreign income records, such as salary slips, W-2, Form 1042-S or tax returns filed abroad</li>
+        </ul>
+        <p>Foreign statements take time to download, so start collecting them now. Our <a href="/articles/fast-ds-2026-documents-checklist-foreign-assets/">full documents checklist</a> lists what is needed for each type of asset.</p>
+
+        <h2 class="section-title">Start with a free eligibility check</h2>
+        <div class="brand-rule"></div>
+        <p>Send us a short note on what you hold abroad, by <a href="https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20a%20free%20FAST-DS%20eligibility%20check.%20What%20I%20hold%20abroad%3A%20" target="_blank" rel="noopener">WhatsApp</a> or <a href="tel:+919849541701">phone</a>. A Chartered Accountant will tell you whether the scheme applies and which route fits, before you decide anything.</p>
+        <p><strong>Our office:</strong> C1, Spaces &amp; More Business Park, Plot 27, Shilpi Enclave, Durgam Cheruvu, Inorbit Mall Road, Madhapur, Hyderabad 500081. Open Monday to Saturday, 10:00 to 19:00.</p>
+
+        <h2 class="section-title">FAST-DS guides from our team</h2>
+        <div class="brand-rule"></div>
+        <ul>
+          <li><a href="/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/">FAST-DS 2026 explained: last date, extension, Form 1, routes and valuation</a></li>
+          <li><a href="/articles/fast-ds-2026-form-1-how-to-file-step-by-step/">How to file Form 1, step by step, and what happens after</a></li>
+          <li><a href="/articles/fast-ds-2026-tax-calculation-examples/">What FAST-DS will cost: worked examples</a></li>
+          <li><a href="/articles/fast-ds-2026-rsu-esop-employees-hyderabad/">FAST-DS for IT employees with RSUs and ESOPs</a></li>
+          <li><a href="/articles/fast-ds-2026-returning-nri-foreign-assets/">FAST-DS for returning NRIs</a></li>
+          <li><a href="/articles/fast-ds-2026-last-date-missed-consequences/">What happens if you miss the last date</a></li>
+          <li><a href="/articles/fast-ds-email-income-tax-department-foreign-assets-ais/">Got a FAST-DS email from the Income Tax Department?</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+"""
+
 def plain(s):
     """Strip tags and decode the few entities we use, for JSON-LD and meta text."""
     s = re.sub(r"<[^>]+>", "", s)
@@ -865,6 +931,7 @@ def page(s):
       </aside>
     </div>
   </section>
+{FASTDS_EXTRA if s["slug"].startswith("fast-ds-2026") else ""}
 {lead_section(s) if form else ""}
   <!-- ═══════════════ PROCESS ═══════════════ -->
   <section class="section section--light">

@@ -1,6 +1,6 @@
 ---
 title: Received a FAST-DS Email from the Income Tax Department? What It Means and What to Do
-seo_title: FAST-DS Email from Income Tax Department: What to Do Before 31 Dec
+seo_title: FAST-DS Email from Income Tax Dept: What to Do Before 31 Dec
 description: Got an Income Tax email about foreign assets and FAST-DS 2026? It is not a notice. How to check AIS Foreign Assets Information and act before 31 December.
 date: 2026-12-09
 updated: 2026-12-22

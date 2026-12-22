@@ -193,6 +193,16 @@ On the income tax e-filing portal. The department's email describes the path as 
 
 No. The scheme is only for foreign assets or income that were not reported. Filing when you hold nothing, or when everything was correctly reported, only creates a non-refundable payment and avoidable risk. A Chartered Accountant can confirm in a short review whether you have anything to declare.
 
+## More FAST-DS guides
+
+- [How to file Form 1, step by step, and what happens after](/articles/fast-ds-2026-form-1-how-to-file-step-by-step/)
+- [What FAST-DS will cost: worked examples of the 60% and ₹1 lakh routes](/articles/fast-ds-2026-tax-calculation-examples/)
+- [Documents checklist for each foreign asset](/articles/fast-ds-2026-documents-checklist-foreign-assets/)
+- [FAST-DS for IT employees with RSUs and ESOPs](/articles/fast-ds-2026-rsu-esop-employees-hyderabad/)
+- [FAST-DS for returning NRIs](/articles/fast-ds-2026-returning-nri-foreign-assets/)
+- [What happens if you miss the last date](/articles/fast-ds-2026-last-date-missed-consequences/)
+- Try the [FAST-DS estimator](/fast-ds-estimator/) for a quick indication of route and cost.
+
 ## How we help
 
 ASKN & Co. LLP handles [FAST-DS 2026 declarations](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) and advises residents and returning NRIs in Hyderabad on foreign assets and foreign income — determining residential status, valuing assets under the scheme rules, choosing the right route, filing Forms 1 and 3, and preparing Schedule FA, FSI and Form 67 correctly in future returns. If you have received a notice about foreign assets, see our [income tax notice reply](/services/income-tax-notice-reply-hyderabad/) service. For cross-border tax planning, see our [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [ITR filing](/services/itr-filing-tax-planning-hyderabad/) services. With the 31 December 2026 deadline close, [contact us](/#contact) as early as possible.

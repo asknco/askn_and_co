@@ -798,3 +798,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .fastds-box .fastds-box-call:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
 @media (max-width: 640px) { .fastds-box { padding: 1.25rem; } .fastds-box h2 { font-size: 1.2rem; } .fastds-box-actions .btn { width: 100%; justify-content: center; } }
 .article-body .fastds-box a.btn { text-decoration: none; }
+
+.fastds-detail .article-body h2.section-title { margin-top: 2.5rem; }
+.fastds-detail .article-body h2.section-title:first-child { margin-top: 0; }
+.fastds-detail .check-list { margin: 1rem 0; }
+
+/* FAST-DS estimator */
+.est-form { display: grid; gap: 1.25rem; margin-bottom: 1.5rem; }
+.est-form label { display: flex; flex-direction: column; gap: 0.4rem; font-weight: 600; color: var(--color-primary); }
+.est-form select, .est-form input { font: inherit; font-weight: 400; padding: 0.75rem 0.9rem; border: 1px solid #c9d3e3; border-radius: 6px; background: #fff; color: #1a2540; }
+.est-form small { font-weight: 400; color: #5a6781; }
+.est-result { background: var(--color-primary); color: #fff; border: 1px solid var(--color-gold); border-radius: 8px; padding: 1.25rem 1.5rem; margin-bottom: 0.75rem; }
+.est-result h3 { color: #fff; margin: 0 0 0.5rem; font-size: 1.35rem; }
+.est-result p { color: rgba(255,255,255,0.9); margin: 0 0 0.6rem; }
+.est-result .est-small { font-size: 0.9rem; color: rgba(255,255,255,0.75); }
+.est-note { font-size: 0.85rem; color: #5a6781; }
+.est-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0 1.5rem; }
+.est-cta .est-wa { background: #25d366; border-color: #25d366; color: #fff; }
+.article-body .est-cta a.btn { text-decoration: none; }
