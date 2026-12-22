@@ -3,7 +3,7 @@ title: FAST-DS 2026: Foreign Assets, Foreign Income and the One-Time Disclosure 
 seo_title: FAST-DS 2026: Last Date, Extension, Form 1 and How to File
 description: FAST-DS 2026 explained: who must report foreign assets and income, the 60% and ₹1 lakh routes, valuation, Forms 1 to 4 and the 31 December 2026 deadline.
 date: 2026-12-05
-updated: 2026-12-09
+updated: 2026-12-22
 category: International Tax
 author: CA Srivatsav Aellanki
 ---
@@ -14,7 +14,7 @@ Indian residents are taxed on their income from anywhere in the world, and they 
 
 ## FAST-DS 2026 in 60 seconds
 
-- **Last date:** 31 December 2026 for Form 1. As of 9 December 2026 we have not seen any extension notified, so plan for 31 December.
+- **Last date:** 31 December 2026 for Form 1. As of 22 December 2026 we have not seen any extension notified, so plan for 31 December.
 - **Extension?** The rules fix the date. Do not wait for one: foreign bank statements, brokerage records and valuations take time to collect.
 - **Who it is for:** residents (and returning NRIs who were resident when the income arose or the asset was acquired) with foreign assets or income not shown in their return.
 - **Cost:** 60% (30% tax plus an equal additional amount) for undisclosed foreign income or assets up to ₹1 crore, or a fixed ₹1 lakh for assets up to ₹5 crore bought from already-taxed money but not reported in Schedule FA.
@@ -178,7 +178,7 @@ No. Amounts paid under the scheme are not refundable in any circumstances.
 
 ### Will the FAST-DS last date of 31 December 2026 be extended?
 
-The rules and the department's own FAQ fix 31 December 2026 as the last date, and no declaration can be filed after it. As of 9 December 2026 we have not seen any extension notified. A date can in principle be changed by notification, but you should not plan around that: if the extension never comes, the scheme is gone. Collect your documents now.
+The rules and the department's own FAQ fix 31 December 2026 as the last date, and no declaration can be filed after it. As of 22 December 2026 we have not seen any extension notified. A date can in principle be changed by notification, but you should not plan around that: if the extension never comes, the scheme is gone. Collect your documents now.
 
 ### I received an email from the Income Tax Department about foreign assets. What should I do?
 

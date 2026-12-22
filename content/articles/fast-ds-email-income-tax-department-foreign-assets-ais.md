@@ -3,6 +3,7 @@ title: Received a FAST-DS Email from the Income Tax Department? What It Means an
 seo_title: FAST-DS Email from Income Tax Department: What to Do Before 31 Dec
 description: Got an Income Tax email about foreign assets and FAST-DS 2026? It is not a notice. How to check AIS Foreign Assets Information and act before 31 December.
 date: 2026-12-09
+updated: 2026-12-22
 category: International Tax
 author: CA Srivatsav Aellanki
 ---
@@ -78,7 +79,7 @@ Then there is nothing to declare. Check the AIS entry, give feedback if it is wr
 
 ### What is the last date for FAST-DS 2026?
 
-31 December 2026. As of 9 December 2026 we have not seen any extension notified, so do not plan around one.
+31 December 2026. As of 22 December 2026 we have not seen any extension notified, so do not plan around one.
 
 ### Can ASKN & Co. LLP help if I received this email?
 
