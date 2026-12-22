@@ -6,6 +6,7 @@ date: 2026-12-05
 updated: 2026-12-22
 category: International Tax
 author: CA Srivatsav Aellanki
+cta: fastds
 ---
 
 Indian residents are taxed on their income from anywhere in the world, and they must report every foreign asset they hold in their income tax return — even a dormant bank account or a few shares received from an employer abroad. Many people do not know this until a message from the income tax department arrives. To give small taxpayers a clean way out, the Finance Act, 2026 introduced the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It is open only until **31 December 2026**. This guide explains the rules on foreign assets and foreign income, how the scheme works, what it costs and whether you should use it.

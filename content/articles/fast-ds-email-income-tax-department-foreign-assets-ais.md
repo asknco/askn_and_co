@@ -6,6 +6,7 @@ date: 2026-12-09
 updated: 2026-12-22
 category: International Tax
 author: CA Srivatsav Aellanki
+cta: fastds-email
 ---
 
 Many taxpayers have received an email from the Income Tax Department saying that their records indicate overseas financial interests, such as a foreign bank account, shares or property, and pointing them to the **FAST-DS 2026** scheme. If you have received one, the first reaction is usually worry. This guide explains what the email is, what it is not, and what to do before the scheme closes on **31 December 2026**.

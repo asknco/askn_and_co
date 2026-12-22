@@ -231,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-countdown]').forEach(function (el) {
       el.textContent = msLeft > 0 ? '· ' + label : '';
     });
-    if (msLeft <= 0) return;
+    if (msLeft <= 0) { document.querySelectorAll('.fastds-box').forEach(function (b) { b.remove(); }); return; }
     var path = location.pathname;
     // Header button: WhatsApp a CA about FAST-DS (every page, incl. the landing page)
     var navInner = document.querySelector('#navbar .nav-inner');

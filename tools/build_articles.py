@@ -27,6 +27,7 @@ import html
 import json
 import math
 import re
+from urllib.parse import quote
 import sys
 from datetime import date
 from pathlib import Path
@@ -354,6 +355,26 @@ def article_page(a, others):
     # Prefer articles on the same subject, so readers and Google move through a topic
     others = sorted(others, key=lambda o: (o["category"] != a["category"], not (o["services"] & a["services"])))
     related = "\n".join(f"        {card(o)}" for o in others[:3])
+    fastds_box = ""
+    if a.get("cta") in ("fastds", "fastds-email"):
+        if a["cta"] == "fastds-email":
+            box_title = "Got the FAST-DS email? We will check it for you."
+            box_text = "Send us a screenshot of the email or your AIS foreign-asset entry. A Chartered Accountant will tell you the same working day whether you have anything to declare."
+            box_wa = "Hello ASKN & Co. LLP, I received a FAST-DS email from the Income Tax Department. Please help me check my foreign assets."
+        else:
+            box_title = "Foreign assets or income not in your ITR? Declare before 31 December."
+            box_text = "Tell us what you hold abroad. A Chartered Accountant will confirm whether FAST-DS applies, which route fits and what it will cost, usually the same working day."
+            box_wa = "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: "
+        fastds_box = f"""
+        <aside class="fastds-box" id="fastds-enquire" aria-label="FAST-DS 2026 help">
+          <p class="fastds-box-chip">FAST-DS 2026 <span data-countdown="2026-12-31T23:59:59+05:30"></span></p>
+          <h2>{box_title}</h2>
+          <p>{box_text}</p>
+          <div class="fastds-box-actions">
+            <a href="https://wa.me/919849541701?text={quote(box_wa)}" target="_blank" rel="noopener" class="btn btn-icon fastds-box-wa">{ICON_WA} WhatsApp a CA</a>
+            <a href="tel:+919849541701" class="btn btn-outline-brand btn-icon fastds-box-call">{ICON_PHONE} Call +91 98495 41701</a>
+          </div>
+        </aside>"""
     return head(a["page_title"], a["description"], a["url"], "article", schema) + f"""
   <header class="page-hero">
     <div class="hero-grid"></div>
@@ -366,7 +387,7 @@ def article_page(a, others):
 
   <section class="section section--white">
     <div class="container">
-      <article class="article-body">
+      <article class="article-body">{fastds_box}
 {a["body"]}
         <aside class="article-cta">
           <h2>Need advice on this?</h2>

@@ -785,3 +785,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (max-width: 340px) { .nav-fastds-text { display: none; } .nav-fastds { padding: 0.5rem; } }
 @media (min-width: 769px) and (max-width: 1000px) { .nav-links { gap: 1rem; } .nav-links a { letter-spacing: 0.05em; font-size: 0.72rem; } .nav-logo { font-size: 1.25rem; } .nav-inner { gap: 0.75rem; } .nav-actions .nav-cta { display: none; } }
 @media (min-width: 1001px) and (max-width: 1200px) { .nav-links { gap: 1.25rem; } .nav-links a { letter-spacing: 0.06em; } .nav-logo { font-size: 1.35rem; } .nav-inner { gap: 1rem; } .nav-actions .nav-cta { padding: 0.5rem 0.8rem; } }
+
+/* FAST-DS enquiry box at the top of FAST-DS articles */
+.fastds-box { background: var(--color-primary); color: #fff; border: 1px solid var(--color-gold); border-radius: 8px; padding: 1.5rem 1.75rem; margin: 0 0 2rem; box-shadow: 0 10px 30px rgba(14, 35, 71, 0.15); }
+.fastds-box h2 { color: #fff; font-size: 1.4rem; margin: 0.4rem 0 0.5rem; line-height: 1.3; }
+.fastds-box p { color: rgba(255, 255, 255, 0.88); margin: 0 0 1rem; }
+.fastds-box .fastds-box-chip { display: inline-block; margin: 0; padding: 0.25rem 0.7rem; border-radius: 999px; background: var(--color-gold); color: var(--color-primary); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.fastds-box-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.fastds-box .fastds-box-wa { background: #25d366; border-color: #25d366; color: #fff; font-weight: 600; }
+.fastds-box .fastds-box-wa:hover { background: #1ebe5b; border-color: #1ebe5b; color: #fff; }
+.fastds-box .fastds-box-call { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.6); }
+.fastds-box .fastds-box-call:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+@media (max-width: 640px) { .fastds-box { padding: 1.25rem; } .fastds-box h2 { font-size: 1.2rem; } .fastds-box-actions .btn { width: 100%; justify-content: center; } }
+.article-body .fastds-box a.btn { text-decoration: none; }
