@@ -137,6 +137,8 @@ Example: you file Form 1 on 20 December 2026. Form 2 must be issued by 31 Januar
 - **You may not need the scheme** if your foreign assets other than immovable property were within ₹20 lakh in every year and all foreign income was taxed. A revised or updated return, where the time allows, may be enough.
 - **Get advice first** if you have already received a notice about foreign assets, if your assets are near the ₹1 crore or ₹5 crore limits, or if a foreign property is involved. The choice of route depends on documents, and a wrong declaration cannot be taken back.
 
+Our team at ASKN & Co. LLP has handled **60+ FAST-DS cases**, from eligibility checks and valuation to Form 1 filing, for residents, returning NRIs and technology employees with foreign shares. In most cases the hard part is deciding the route and valuing the assets, not filling in the form.
+
 > **Want a Chartered Accountant to handle your declaration?** [Check my eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.). The earlier you start, the easier it is to collect foreign statements before the deadline.
 
 ## Common mistakes
