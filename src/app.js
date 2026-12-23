@@ -263,7 +263,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bar.setAttribute('aria-label', 'FAST-DS 2026 reminder');
     bar.innerHTML =
       '<a class="fastds-bar-link" href="' + LANDING + '#enquire">' +
-        '<span class="fastds-bar-chip">FAST-DS 2026</span>' +
+        '<span class="fastds-bar-chip">' + (days <= 7 ? 'LAST WEEK' : 'FAST-DS 2026') + '</span>' +
         '<span class="fastds-bar-text">Foreign assets not in your ITR? Declare by 31 Dec — <strong>' + label + '</strong></span>' +
         '<span class="fastds-bar-cta">Check eligibility &rarr;</span>' +
       '</a>' +

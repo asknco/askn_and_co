@@ -24,9 +24,9 @@ SERVICES = [
   {
     "slug": "fast-ds-2026-foreign-asset-disclosure-hyderabad",
     "nav": "FAST-DS 2026 Foreign Asset Disclosure",
-    "title": "FAST-DS 2026 Consultant in Hyderabad — Foreign Asset Disclosure | ASKN &amp; Co. LLP",
-    "desc": "Chartered Accountants for FAST-DS 2026 in Hyderabad: eligibility check, valuation, Form 1 filing and payment for foreign assets and income. Last date 31 December 2026.",
-    "h1": "FAST-DS 2026 — Foreign Asset &amp; Income Disclosure, Handled by Chartered Accountants",
+    "title": "FAST-DS 2026 Filing Help in Hyderabad | ASKN &amp; Co. LLP",
+    "desc": "FAST-DS 2026 filing help from Chartered Accountants in Madhapur, Hyderabad: eligibility, valuation, Form 1, payment. 60+ cases handled. Ends 31 Dec 2026.",
+    "h1": "FAST-DS 2026 Filing Help in Hyderabad: Foreign Asset &amp; Income Disclosure by Chartered Accountants",
     "lead": "Foreign shares, RSUs, bank accounts or income left out of your past returns? The one-time FAST-DS 2026 scheme closes on 31 December 2026. We check your eligibility, value your assets, file your declaration and see it through to the final certificate.",
     "hero_note": 'Declarations close <strong>31 December 2026</strong> <span data-countdown="2026-12-31T23:59:59+05:30"></span>',
     "service_type": "FAST-DS 2026 foreign asset and income disclosure",
