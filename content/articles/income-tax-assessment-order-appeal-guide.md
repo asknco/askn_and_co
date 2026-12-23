@@ -118,3 +118,5 @@ If the additions are small and do not allege misreporting, applying for immunity
 The CIT(A) is expected to decide appeals within a year where possible, but appeals often take longer. A stay of demand protects you in the meantime.
 
 > Section references are to the Income-tax Act, 1961, which continues to govern assessments and appeals for tax years up to 2025-26.
+
+Step-by-step guides: [how to file an appeal before the CIT(A) in Form 35](/articles/income-tax-appeal-cit-appeals-form-35-time-limit-fee/), [stay of demand while the appeal is pending](/articles/stay-of-income-tax-demand-appeal-pending-section-220-6/) and the [ITAT appeal in Form 36](/articles/itat-appeal-form-36-time-limit-fee-hyderabad/).

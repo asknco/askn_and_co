@@ -118,9 +118,9 @@ SERVICES = [
   {
     "slug": "income-tax-appeals-litigation-hyderabad",
     "nav": "Income Tax Appeals",
-    "title": "Income Tax Appeal CA in Hyderabad — CIT(A) &amp; ITAT | ASKN &amp; Co. LLP",
-    "desc": "Income tax appeals before CIT(A), NFAC and ITAT Hyderabad, stay of demand and penalty appeals. Chartered Accountants in Madhapur, Hyderabad with a dedicated tax litigation practice.",
-    "h1": "Income Tax Appeals &amp; Litigation in Hyderabad — CIT(A) and ITAT",
+    "title": "Income Tax Appeals in Hyderabad: CIT(A), NFAC &amp; ITAT | ASKN &amp; Co.",
+    "desc": "Income tax appeals in Hyderabad: Form 35 before CIT(A)/NFAC, Form 36 before ITAT, stay of demand and penalty appeals by Chartered Accountants.",
+    "h1": "Income Tax Appeals in Hyderabad: CIT(A), NFAC and ITAT Appeal Lawyers and CAs",
     "lead": "Appeals, written submissions and representation before the CIT(A), the National Faceless Appeal Centre and the Income Tax Appellate Tribunal, Hyderabad Bench.",
     "service_type": "Income tax appeals and litigation",
     "intro": [
@@ -150,6 +150,8 @@ SERVICES = [
       ("What is the time limit to file an income tax appeal before CIT(A)?", "An appeal before the CIT(A) generally has to be filed within 30 days of receiving the assessment or penalty order. Appeals filed late need a condonation request explaining the delay, so it is best to contact us as soon as the order arrives."),
       ("What is the time limit to appeal to the ITAT?", "An appeal to the Income Tax Appellate Tribunal is generally filed within 60 days of receiving the CIT(A) order. The department can also appeal, in which case you can file cross-objections."),
       ("Can I get a stay on the tax demand while my appeal is pending?", "Yes, a stay can be requested. Under CBDT guidelines the Assessing Officer generally expects a part of the disputed demand — commonly 20% — to be paid, although a lower amount can be sought where the case merits it."),
+      ("What is the fee for filing an income tax appeal?", "The appeal fee before the CIT(A) is Rs 250, Rs 500 or Rs 1,000 depending on the total income assessed, and Rs 250 where the appeal is not about computing total income. The ITAT fee is Rs 500, Rs 1,500 or 1% of the assessed income up to Rs 10,000. See our guides to <a href=\"/articles/income-tax-appeal-cit-appeals-form-35-time-limit-fee/\">Form 35</a> and the <a href=\"/articles/itat-appeal-form-36-time-limit-fee-hyderabad/\">ITAT appeal</a>."),
+      ("Do I have to pay the tax before filing an appeal?", "You must pay the tax on the income you returned. You do not have to pay the whole disputed demand to file the appeal, but you may be asked to pay part of it, commonly 20%, to get a stay of recovery. See our guide to <a href=\"/articles/stay-of-income-tax-demand-appeal-pending-section-220-6/\">stay of demand</a>."),
       ("Can a Chartered Accountant appear before the ITAT?", "Yes. Chartered Accountants are authorised representatives before the CIT(A) and the ITAT. Our partners appear before ITAT Hyderabad and handle appeals for clients across India."),
       ("Do you also handle GST appeals?", "Yes. Our GST partners represent clients before GST appellate authorities and the GST Appellate Tribunal. See <a href=\"/services/gst-consultant-hyderabad/\">GST services</a>."),
     ],
@@ -689,6 +691,37 @@ FOREIGNSUB_EXTRA = """
   </section>
 """
 
+APPEALS_EXTRA = """
+  <!-- ═══════════════ APPEAL TIME LIMITS ═══════════════ -->
+  <section class="section section--light fastds-detail">
+    <div class="container">
+      <div class="article-body">
+        <h2 class="section-title">Income tax appeal time limits at a glance</h2>
+        <div class="brand-rule"></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Stage</th><th scope="col">Form</th><th scope="col">Time limit</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Appeal to the CIT(A) / NFAC against an assessment or penalty order</th><td>Form 35</td><td>30 days from service of the order or notice of demand</td></tr>
+            <tr><th scope="row">Appeal to the ITAT against the CIT(A) order</th><td>Form 36</td><td>60 days from receipt of the order</td></tr>
+            <tr><th scope="row">Cross-objections when the department appeals to the ITAT</th><td>Form 36A</td><td>30 days from notice of the appeal</td></tr>
+            <tr><th scope="row">Appeal to the High Court against the ITAT order</th><td>Section 260A appeal</td><td>120 days, on a substantial question of law</td></tr>
+          </tbody>
+        </table></div>
+        <p>Late appeals need an application for condonation of delay showing sufficient cause, which is not automatic. The limits above follow the Income-tax Act, 1961, which governs assessment years up to 2025-26. Received an order? Send it to us on WhatsApp with the date you received it.</p>
+        <h3>Guides to each stage of an income tax appeal</h3>
+        <ul>
+          <li><a href="/articles/income-tax-assessment-order-appeal-guide/">Received an assessment order? Your options and how an appeal works</a></li>
+          <li><a href="/articles/income-tax-appeal-cit-appeals-form-35-time-limit-fee/">How to file an appeal before the CIT(A): Form 35, time limit and fee</a></li>
+          <li><a href="/articles/stay-of-income-tax-demand-appeal-pending-section-220-6/">Stay of demand while the appeal is pending: the 20% payment</a></li>
+          <li><a href="/articles/itat-appeal-form-36-time-limit-fee-hyderabad/">ITAT appeal (Form 36): time limit, fee, stay and ITAT Hyderabad</a></li>
+          <li><a href="/articles/penalty-notice-section-270a-under-reporting-misreporting/">Penalty under section 270A and how to appeal it</a></li>
+          <li><a href="/articles/section-148-reassessment-notice/">Reassessment notice under section 148</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+"""
+
 def plain(s):
     """Strip tags and decode the few entities we use, for JSON-LD and meta text."""
     s = re.sub(r"<[^>]+>", "", s)
@@ -966,6 +999,7 @@ def page(s):
   </section>
 {FASTDS_EXTRA if s["slug"].startswith("fast-ds-2026") else ""}
 {FOREIGNSUB_EXTRA if s["slug"] == "foreign-subsidiary-incorporation-hyderabad" else ""}
+{APPEALS_EXTRA if s["slug"] == "income-tax-appeals-litigation-hyderabad" else ""}
 {lead_section(s) if form else ""}
   <!-- ═══════════════ PROCESS ═══════════════ -->
   <section class="section section--light">
