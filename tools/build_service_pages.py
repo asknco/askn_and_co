@@ -334,10 +334,10 @@ SERVICES = [
   {
     "slug": "foreign-subsidiary-incorporation-hyderabad",
     "nav": "Foreign Subsidiary &amp; NRI Incorporation",
-    "title": "Foreign Subsidiary &amp; NRI Company Incorporation in Hyderabad | ASKN &amp; Co. LLP",
-    "desc": "Set up an Indian subsidiary of a foreign company, or an NRI-owned company, in Hyderabad: incorporation, FDI and RBI filings, bank account, tax and transfer pricing by Chartered Accountants.",
+    "title": "Foreign Subsidiary, NRI &amp; ODI Company Setup | ASKN &amp; Co. LLP",
+    "desc": "Indian subsidiary of a foreign company, NRI company or overseas subsidiary (ODI) of an Indian company: incorporation, FDI/ODI, RBI filings and tax by Chartered Accountants.",
     "h1": "Foreign Subsidiary &amp; NRI Company Incorporation in Hyderabad",
-    "lead": "For foreign companies setting up in India and NRI founders starting a company here — incorporation, RBI reporting, banking, tax and compliance, handled by one firm of Chartered Accountants in Madhapur.",
+    "lead": "For foreign companies setting up in India, NRI founders starting a company here and Indian companies setting up a subsidiary abroad — incorporation, RBI reporting, banking, tax and compliance, handled by one firm of Chartered Accountants in Madhapur.",
     "service_type": "Foreign subsidiary and NRI company incorporation",
     "wa_message": "Hello ASKN & Co. LLP, I would like to set up an Indian subsidiary / NRI-owned company.",
     "intro": [
@@ -370,6 +370,8 @@ SERVICES = [
       ("How long does it take to set up a foreign subsidiary in India?", "Incorporation usually takes two to four weeks once the apostilled documents and digital signatures are ready. Getting documents apostilled abroad is often the longest step, so we share the checklist on the first day."),
       ("What RBI filings are needed after the foreign investment comes in?", "The money must come in through banking channels, shares must be allotted within 60 days of receiving it, and Form FC-GPR must be filed on the RBI's FIRMS portal within 30 days of allotment. The company also files the annual return on foreign liabilities and assets (FLA) by 15 July every year."),
       ("Can NRIs or OCI cardholders start a company in India?", "Yes. NRIs and OCI cardholders can be directors and shareholders of an Indian company. They can invest on a repatriation basis, through an NRE or FCNR account, which is treated as foreign investment, or on a non-repatriation basis, through an NRO account, which is treated like domestic investment. At least one director must be resident in India."),
+      ("Can an Indian company set up a subsidiary abroad?", "Yes. An Indian company, LLP or registered partnership firm can make overseas direct investment under the automatic route if it is eligible, the foreign entity has limited liability and a bona fide business, and total financial commitment stays within the limit linked to its net worth. Form FC must be filed through the authorised dealer bank, and the Unique Identification Number allotted, before the first remittance. See our <a href=\"/articles/overseas-subsidiary-indian-company-odi-rules-form-fc/\">ODI guide</a>."),
+      ("What is the Annual Performance Report for an overseas subsidiary?", "An APR must be filed through the authorised dealer bank for each foreign entity every year by 31 December, based on its audited accounts. A delayed APR can be regularised with a late submission fee of Rs 7,500, but until then the bank cannot facilitate further remittances to that entity. Read our <a href=\"/articles/odi-annual-performance-report-apr-31-december/\">APR guide</a>."),
       ("Do transfer pricing rules apply to a new subsidiary?", "Yes. Transactions between the Indian subsidiary and its foreign parent or group companies are international transactions. They must be priced at arm's length and reported every year in an accountant's transfer pricing report, with supporting documentation once the prescribed thresholds are crossed. See our <a href=\"/services/international-tax-transfer-pricing-hyderabad/\">international tax and transfer pricing</a> service."),
     ],
     "lead_form": {
@@ -657,6 +659,36 @@ FASTDS_EXTRA = """
   </section>
 """
 
+FOREIGNSUB_EXTRA = """
+  <!-- ═══════════════ OVERSEAS SUBSIDIARY (ODI) ═══════════════ -->
+  <section class="section section--light fastds-detail">
+    <div class="container">
+      <div class="article-body">
+        <h2 class="section-title">Setting up a subsidiary abroad from India (ODI)</h2>
+        <div class="brand-rule"></div>
+        <p>Indian companies, LLPs and founders who set up a US, UAE, Singapore or UK subsidiary are making <strong>overseas direct investment (ODI)</strong> under FEMA. Most cases go through the automatic route, but the filing order matters: <strong>Form FC and the UIN come before the first remittance</strong>, share certificate evidence follows within six months, and an <strong>Annual Performance Report is due every 31 December</strong>.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Stage</th><th scope="col">What happens</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Before investing</th><td>Check eligibility, permitted activity, the financial commitment limit linked to net worth and the limited-liability structure of the foreign entity</td></tr>
+            <tr><th scope="row">At investment</th><td>Form FC through your authorised dealer bank, UIN allotted, remittance by banking channel</td></tr>
+            <tr><th scope="row">Within six months</th><td>Share certificate or equivalent evidence of investment to the bank</td></tr>
+            <tr><th scope="row">Every year</th><td>APR by 31 December, FLA return by 15 July, transfer pricing report, Schedule FA and Form 67 in the tax return</td></tr>
+          </tbody>
+        </table></div>
+        <h3>Guides for Indian companies investing abroad</h3>
+        <ul>
+          <li><a href="/articles/overseas-subsidiary-indian-company-odi-rules-form-fc/">Setting up an overseas subsidiary from India: ODI rules, Form FC and limits</a></li>
+          <li><a href="/articles/us-subsidiary-indian-company-delaware-odi-tax/">US (Delaware) subsidiary for an Indian company: ODI and tax</a></li>
+          <li><a href="/articles/uae-subsidiary-indian-company-odi-tax-setup/">UAE (Dubai) subsidiary for an Indian company: ODI and tax</a></li>
+          <li><a href="/articles/odi-annual-performance-report-apr-31-december/">ODI Annual Performance Report (APR): due 31 December</a></li>
+          <li><a href="/articles/foreign-company-subsidiary-india-setup/">The other direction: how a foreign company sets up a subsidiary in India</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+"""
+
 def plain(s):
     """Strip tags and decode the few entities we use, for JSON-LD and meta text."""
     s = re.sub(r"<[^>]+>", "", s)
@@ -933,6 +965,7 @@ def page(s):
     </div>
   </section>
 {FASTDS_EXTRA if s["slug"].startswith("fast-ds-2026") else ""}
+{FOREIGNSUB_EXTRA if s["slug"] == "foreign-subsidiary-incorporation-hyderabad" else ""}
 {lead_section(s) if form else ""}
   <!-- ═══════════════ PROCESS ═══════════════ -->
   <section class="section section--light">

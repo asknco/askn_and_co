@@ -1,7 +1,7 @@
 ---
 title: How a Foreign Company Sets Up a Subsidiary in India: A Step-by-Step Guide
 seo_title: How to Set Up a Foreign Subsidiary in India: Step by Step
-description: Step-by-step guide for foreign companies setting up an Indian subsidiary: FDI route, structure, apostilled documents, SPICe+, FC-GPR, and first-year tax and transfer pricing.
+description: Step-by-step guide for foreign companies setting up an Indian subsidiary: FDI route, apostilled documents, SPICe+, FC-GPR and first-year tax.
 date: 2026-12-01
 category: Company Law
 ---
@@ -121,4 +121,4 @@ Form FC-GPR within 30 days of allotting shares to the foreign investor, and the 
 
 ## How we help
 
-ASKN & Co. LLP handles [foreign subsidiary and NRI company incorporation](/services/foreign-subsidiary-incorporation-hyderabad/) in Hyderabad end to end — the FDI route check, apostille checklist, incorporation, bank account, RBI filings, GST and tax registrations — and then the accounting, audit and [transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) that follow. Setting up a technology or shared-services centre? Read our [GCC set-up and tax compliance checklist](/articles/gcc-setup-hyderabad-tax-compliance-checklist/).
+ASKN & Co. LLP handles [foreign subsidiary and NRI company incorporation](/services/foreign-subsidiary-incorporation-hyderabad/) in Hyderabad end to end — the FDI route check, apostille checklist, incorporation, bank account, RBI filings, GST and tax registrations — and then the accounting, audit and [transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) that follow. Setting up a technology or shared-services centre? Read our [GCC set-up and tax compliance checklist](/articles/gcc-setup-hyderabad-tax-compliance-checklist/). Going the other way, an Indian company setting up a subsidiary abroad should read our guide to [overseas subsidiaries and ODI](/articles/overseas-subsidiary-indian-company-odi-rules-form-fc/).
