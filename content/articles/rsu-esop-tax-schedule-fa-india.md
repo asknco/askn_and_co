@@ -78,3 +78,5 @@ ITR-2, or ITR-3 if you also have business income. ITR-1 cannot be used by taxpay
 ASKN & Co. LLP prepares returns for employees with RSUs, ESOPs and foreign accounts, computes capital gains lot by lot and handles notices arising from earlier years. See our [ITR filing and tax planning](/services/itr-filing-tax-planning-hyderabad/) service.
 
 > This article is based on the Income-tax Act, 1961, which applies up to tax year 2025-26. The Income-tax Act, 2025 applies from tax year 2026-27.
+
+Invest in US shares through an app such as INDmoney? Read our guide to [tax, Schedule FA and TCS on US stocks](/articles/us-stocks-indmoney-tax-schedule-fa-tcs-india/).

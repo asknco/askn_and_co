@@ -203,6 +203,7 @@ No. The scheme is only for foreign assets or income that were not reported. Fili
 - [FAST-DS for IT employees with RSUs and ESOPs](/articles/fast-ds-2026-rsu-esop-employees-hyderabad/)
 - [FAST-DS for returning NRIs](/articles/fast-ds-2026-returning-nri-foreign-assets/)
 - [What happens if you miss the last date](/articles/fast-ds-2026-last-date-missed-consequences/)
+- [US stocks through INDmoney or another app: what to report](/articles/us-stocks-indmoney-tax-schedule-fa-tcs-india/)
 - Try the [FAST-DS estimator](/fast-ds-estimator/) for a quick indication of route and cost.
 
 ## How we help
