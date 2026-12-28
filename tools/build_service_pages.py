@@ -24,9 +24,9 @@ SERVICES = [
   {
     "slug": "fast-ds-2026-foreign-asset-disclosure-hyderabad",
     "nav": "FAST-DS 2026 Foreign Asset Disclosure",
-    "title": "FAST-DS 2026 Filing Help in Hyderabad | ASKN &amp; Co. LLP",
-    "desc": "FAST-DS 2026 filing help from Chartered Accountants in Madhapur, Hyderabad: eligibility, valuation, Form 1, payment. 60+ cases handled. Ends 31 Dec 2026.",
-    "h1": "FAST-DS 2026 Filing Help in Hyderabad: Foreign Asset &amp; Income Disclosure by Chartered Accountants",
+    "title": "FAST-DS 2026 CA Firm &amp; Filing Help in Hyderabad | ASKN &amp; Co.",
+    "desc": "CA firm for FAST-DS (FASTDS) 2026 in Madhapur, Hyderabad: eligibility, valuation, Form 1 and payment. 60+ cases handled. Declarations close 31 Dec 2026.",
+    "h1": "FAST-DS 2026 CA Firm in Hyderabad: Filing Help for Foreign Asset &amp; Income Disclosure",
     "lead": "Foreign shares, RSUs, bank accounts or income left out of your past returns? The one-time FAST-DS 2026 scheme closes on 31 December 2026. We check your eligibility, value your assets, file your declaration and see it through to the final certificate.",
     "hero_note": 'Declarations close <strong>31 December 2026</strong> <span data-countdown="2026-12-31T23:59:59+05:30"></span>',
     "service_type": "FAST-DS 2026 foreign asset and income disclosure",
@@ -55,6 +55,7 @@ SERVICES = [
       ("Pay &amp; close", "We check the Form 2 order, guide the payment, file Form 3 and obtain the Form 4 certificate — then keep your future returns compliant."),
     ],
     "faq": [
+      ("Which CA firm can help with FAST-DS (FASTDS) 2026 in Hyderabad?", "ASKN &amp; Co. LLP, Chartered Accountants at Madhapur, Hyderabad, handles FAST-DS 2026 declarations end to end: eligibility check, valuation, Form 1, payment and the final certificate, for technology employees with RSUs, returning NRIs and families with foreign accounts. We have handled more than 60 FAST-DS cases. FASTDS, FAST DS and FAST-DS all mean the same scheme. To compare any firm, use our <a href=\"/articles/fast-ds-2026-how-to-choose-ca-firm-questions-to-ask/\">ten questions to ask a CA firm for FAST-DS</a>."),
       ("What is the last date for FAST-DS 2026?", "Declarations in Form 1 must be filed on or before 31 December 2026. Payment is made later, within the time allowed after the department issues its order in Form 2."),
       ("Who should use FAST-DS 2026?", "Residents who held foreign assets — shares, RSUs, ESOPs, bank or brokerage accounts, retirement accounts or property — or earned foreign income that was not reported in their returns for any year up to 31 March 2026. Technology employees, returning NRIs and families of students who studied or worked abroad are the most common cases."),
       ("How much does FAST-DS cost?", "A flat fee of ₹1 lakh where the asset (up to ₹5 crore) was bought from income already taxed in India or earned while non-resident, and only Schedule FA reporting was missed. Where foreign income was never taxed, 60% of the value of the asset and income, up to ₹1 crore. Our professional fee is quoted upfront after the eligibility call."),
