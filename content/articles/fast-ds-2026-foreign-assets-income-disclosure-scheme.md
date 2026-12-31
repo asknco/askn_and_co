@@ -1,7 +1,7 @@
 ---
 title: FAST-DS 2026: Foreign Assets, Foreign Income and the One-Time Disclosure Scheme Explained
-seo_title: FAST-DS 2026: Last Date, Extension, Form 1 and How to File
-description: FAST-DS 2026 explained: who must report foreign assets and income, the 60% and ₹1 lakh routes, valuation, Forms 1 to 4 and the 31 January 2027 deadline.
+seo_title: FAST-DS 2026: Extended to 31 Jan 2027, Form 1, How to File
+description: FAST-DS 2026 last date extended to 31 January 2027. Who must report foreign assets, the 60% and ₹1 lakh routes, valuation and Forms 1 to 4 explained.
 date: 2026-12-05
 updated: 2026-12-31
 category: International Tax
@@ -203,6 +203,7 @@ No. The scheme is only for foreign assets or income that were not reported. Fili
 - [FAST-DS for IT employees with RSUs and ESOPs](/articles/fast-ds-2026-rsu-esop-employees-hyderabad/)
 - [RSU and ESPP: ITR filing, Schedule FA and FAST-DS (E-Trade, Fidelity, Morgan Stanley)](/articles/rsu-espp-itr-filing-schedule-fa-etrade-fidelity-morgan-stanley/)
 - [FAST-DS for returning NRIs](/articles/fast-ds-2026-returning-nri-foreign-assets/)
+- [FAST-DS last date extended to 31 January 2027: what changed](/articles/fast-ds-2026-last-date-extended-31-january-2027/)
 - [What happens if you miss the last date](/articles/fast-ds-2026-last-date-missed-consequences/)
 - [How to choose a CA firm for FAST-DS: 10 questions to ask](/articles/fast-ds-2026-how-to-choose-ca-firm-questions-to-ask/)
 - [US stocks through INDmoney or another app: what to report](/articles/us-stocks-indmoney-tax-schedule-fa-tcs-india/)
