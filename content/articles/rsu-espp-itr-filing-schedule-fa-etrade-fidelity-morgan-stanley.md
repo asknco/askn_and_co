@@ -6,6 +6,7 @@ date: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
+wa: Hello ASKN & Co. LLP, I read your article on RSU and ESPP tax and FASTDS. I need help with my RSU / ESPP ITR filing or FASTDS declaration. Brokerage (E-Trade / Fidelity / Morgan Stanley / Schwab):
 ---
 
 If you work in India for a company that gives you **RSUs** or an **Employee Stock Purchase Plan (ESPP)** of a foreign parent, your shares probably sit in a brokerage account at a stock plan provider such as **E-Trade from Morgan Stanley, Fidelity, Morgan Stanley at Work (Shareworks), Charles Schwab, Merrill Lynch or Computershare**. Each time shares vest or are bought, Indian tax rules apply. Each share you hold at the end of the year must be reported as a foreign asset. Many employees learn this only when the Income Tax Department sends an email.

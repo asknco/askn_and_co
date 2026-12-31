@@ -236,7 +236,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Header button: WhatsApp a CA about FAST-DS (every page, incl. the landing page)
     var navInner = document.querySelector('#navbar .nav-inner');
     if (navInner && !navInner.querySelector('.nav-fastds')) {
-      var wa = 'https://wa.me/919849541701?text=' + encodeURIComponent('Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: ');
+      var pageBox = document.querySelector('.fastds-box[data-wa]');
+      var wa = 'https://wa.me/919849541701?text=' + encodeURIComponent(pageBox ? pageBox.getAttribute('data-wa') : 'Hello ASKN & Co. LLP, I need help with my FASTDS 2026 declaration. What I hold abroad: ');
       var btn = document.createElement('a');
       btn.className = 'nav-fastds';
       btn.href = wa;

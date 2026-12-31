@@ -7,6 +7,7 @@ updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
+wa: Hello ASKN & Co. LLP, I read your article on FASTDS for RSU and ESOP employees. I need help with my RSU / ESPP FASTDS declaration. Company and brokerage (E-Trade / Fidelity / Morgan Stanley / Schwab):
 ---
 
 Thousands of technology professionals in Hyderabad receive **RSUs or ESOPs of a foreign parent company**, hold the shares in a US brokerage account and sometimes keep the sale proceeds in a US bank account. Each of these is a foreign asset that must appear in **Schedule FA** of the Indian return. Many people did not know this, and the one-time **FAST-DS 2026** scheme, open until **31 January 2027**, is a way to put it right. This guide explains how the scheme applies to employee share plans. For tax on the plans themselves, see our guide to [RSU and ESOP tax and Schedule FA](/articles/rsu-esop-tax-schedule-fa-india/).

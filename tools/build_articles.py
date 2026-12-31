@@ -356,17 +356,23 @@ def article_page(a, others):
     others = sorted(others, key=lambda o: (o["category"] != a["category"], not (o["services"] & a["services"])))
     related = "\n".join(f"        {card(o)}" for o in others[:3])
     fastds_box = ""
+    # WhatsApp message for this page: a 'wa:' line in the article header wins, else a FASTDS default
+    wa_msg = a.get("wa") or ""
+    if not wa_msg and a.get("cta") == "fastds-email":
+        wa_msg = "Hello ASKN & Co. LLP, I received a FASTDS email from the Income Tax Department. Please help me check my foreign assets."
+    elif not wa_msg and a.get("cta") == "fastds":
+        wa_msg = "Hello ASKN & Co. LLP, I read your FASTDS article and need help with my FASTDS 2026 declaration. What I hold abroad: "
     if a.get("cta") in ("fastds", "fastds-email"):
         if a["cta"] == "fastds-email":
             box_title = "Got the FAST-DS email? We will check it for you."
             box_text = "Send us a screenshot of the email or your AIS foreign-asset entry. A Chartered Accountant will tell you the same working day whether you have anything to declare."
-            box_wa = "Hello ASKN & Co. LLP, I received a FAST-DS email from the Income Tax Department. Please help me check my foreign assets."
+            box_wa = wa_msg
         else:
             box_title = "Foreign assets or income not in your ITR? Declare before 31 January."
             box_text = "Tell us what you hold abroad. A Chartered Accountant will confirm whether FAST-DS applies, which route fits and what it will cost, usually the same working day."
-            box_wa = "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: "
+            box_wa = wa_msg
         fastds_box = f"""
-        <aside class="fastds-box" id="fastds-enquire" aria-label="FAST-DS 2026 help">
+        <aside class="fastds-box" id="fastds-enquire" aria-label="FAST-DS 2026 help" data-wa="{esc(box_wa)}">
           <p class="fastds-box-chip">FAST-DS 2026 <span data-countdown="2027-01-31T23:59:59+05:30"></span></p>
           <h2>{box_title}</h2>
           <p>{box_text}</p>
@@ -375,7 +381,7 @@ def article_page(a, others):
             <a href="tel:+919849541701" class="btn btn-outline-brand btn-icon fastds-box-call">{ICON_PHONE} Call +91 98495 41701</a>
           </div>
         </aside>"""
-    return head(a["page_title"], a["description"], a["url"], "article", schema) + f"""
+    page = head(a["page_title"], a["description"], a["url"], "article", schema) + f"""
   <header class="page-hero">
     <div class="hero-grid"></div>
     <div class="container page-hero-body">
@@ -415,6 +421,9 @@ def article_page(a, others):
     </div>
   </section>
 """ + foot()
+    if wa_msg:  # every WhatsApp link on the page (box, inline, bottom CTA, floating button) uses it
+        page = re.sub(r'https://wa\.me/919849541701\?text=[^"\s)]*', lambda _m: "https://wa.me/919849541701?text=" + quote(wa_msg), page)
+    return page
 
 
 def index_page(articles):

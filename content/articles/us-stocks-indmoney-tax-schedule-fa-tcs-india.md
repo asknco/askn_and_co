@@ -5,6 +5,7 @@ description: Tax on US stocks bought via INDmoney or similar apps: capital gains
 date: 2026-12-26
 category: International Tax
 cta: fastds
+wa: Hello ASKN & Co. LLP, I read your article on US stocks via INDmoney. I need help with my ITR, Schedule FA or FASTDS declaration. Platform and holdings:
 ---
 
 Many Indian investors now buy US shares and ETFs through apps such as **INDmoney**. The buying is easy. The tax and reporting that follow are not, and they are the part most people miss. A foreign share held through an app is a **foreign asset** for Indian tax, and it must be disclosed in your income tax return whether or not you made a profit.
