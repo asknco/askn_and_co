@@ -3,12 +3,13 @@ title: FAST-DS 2026 Documents Checklist: What to Collect for Each Foreign Asset
 seo_title: FAST-DS 2026 Documents Checklist for Foreign Assets
 description: Documents needed for a FAST-DS 2026 declaration: bank statements from opening, brokerage and RSU records, 401(k), property valuation and returns. Start now.
 date: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-The slowest part of a **FAST-DS 2026** declaration is usually collecting foreign statements, not filing the form. Banks and brokers abroad can take days to send statements, and the scheme needs more history than most people expect. With declarations closing on **31 December 2026**, start collecting now. This checklist covers each type of asset. For the rules, see [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
+The slowest part of a **FAST-DS 2026** declaration is usually collecting foreign statements, not filing the form. Banks and brokers abroad can take days to send statements, and the scheme needs more history than most people expect. With declarations closing on **31 January 2027**, start collecting now. This checklist covers each type of asset. For the rules, see [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
 
 > **Want us to tell you exactly what your case needs?** [Check your eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
@@ -89,7 +90,7 @@ For listed shares the scheme uses the price on 31 March 2026. Property and other
 
 ### How much time should I allow?
 
-Foreign statements can take several days. Start now and aim to have documents with your Chartered Accountant well before the deadline of 31 December 2026.
+Foreign statements can take several days. Start now and aim to have documents with your Chartered Accountant well before the deadline of 31 January 2027.
 
 ## How we help
 

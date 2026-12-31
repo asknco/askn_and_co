@@ -1,22 +1,22 @@
 ---
 title: FAST-DS 2026: Foreign Assets, Foreign Income and the One-Time Disclosure Scheme Explained
 seo_title: FAST-DS 2026: Last Date, Extension, Form 1 and How to File
-description: FAST-DS 2026 explained: who must report foreign assets and income, the 60% and ₹1 lakh routes, valuation, Forms 1 to 4 and the 31 December 2026 deadline.
+description: FAST-DS 2026 explained: who must report foreign assets and income, the 60% and ₹1 lakh routes, valuation, Forms 1 to 4 and the 31 January 2027 deadline.
 date: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-Indian residents are taxed on their income from anywhere in the world, and they must report every foreign asset they hold in their income tax return — even a dormant bank account or a few shares received from an employer abroad. Many people do not know this until a message from the income tax department arrives. To give small taxpayers a clean way out, the Finance Act, 2026 introduced the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It is open only until **31 December 2026**. This guide explains the rules on foreign assets and foreign income, how the scheme works, what it costs and whether you should use it.
+Indian residents are taxed on their income from anywhere in the world, and they must report every foreign asset they hold in their income tax return — even a dormant bank account or a few shares received from an employer abroad. Many people do not know this until a message from the income tax department arrives. To give small taxpayers a clean way out, the Finance Act, 2026 introduced the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It is open only until **31 January 2027**. This guide explains the rules on foreign assets and foreign income, how the scheme works, what it costs and whether you should use it.
 
-> **Not sure whether FAST-DS applies to you?** Declarations close on 31 December 2026. [Check your eligibility with our Chartered Accountants](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) — we confirm the route, value your assets and file Form 1 for you — or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
+> **Not sure whether FAST-DS applies to you?** Declarations close on 31 January 2027. [Check your eligibility with our Chartered Accountants](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) — we confirm the route, value your assets and file Form 1 for you — or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
 ## FAST-DS 2026 in 60 seconds
 
-- **Last date:** 31 December 2026 for Form 1. As of 22 December 2026 we have not seen any extension notified, so plan for 31 December.
-- **Extension?** The rules fix the date. Do not wait for one: foreign bank statements, brokerage records and valuations take time to collect.
+- **Last date:** 31 January 2027 for Form 1. The CBDT extended it from 31 December 2026 (Notification No. 169/2026, dated 30 December 2026).
+- **Another extension?** The date has already been moved once. Do not wait for another: foreign bank statements, brokerage records and valuations take time to collect.
 - **Who it is for:** residents (and returning NRIs who were resident when the income arose or the asset was acquired) with foreign assets or income not shown in their return.
 - **Cost:** 60% (30% tax plus an equal additional amount) for undisclosed foreign income or assets up to ₹1 crore, or a fixed ₹1 lakh for assets up to ₹5 crore bought from already-taxed money but not reported in Schedule FA.
 - **What you get:** immunity under the Black Money Act for the declared asset or income, up to 31 March 2026.
@@ -107,7 +107,7 @@ The bank account rule often surprises people. An account with a small balance to
 
 ## The procedure, step by step
 
-1. **Form 1 — declaration.** File online on the income tax e-filing portal on or before **31 December 2026**, verified by digital signature or electronic verification code.
+1. **Form 1 — declaration.** File online on the income tax e-filing portal on or before **31 January 2027**, verified by digital signature or electronic verification code.
 2. **Form 2 — order.** The department issues an order stating the amount payable, within one month from the end of the month in which you file the declaration.
 3. **Payment.** Pay within two months from the end of the month in which you receive Form 2, through challan **ITNS 289** under "e-Pay Tax" on the portal. A further two months is allowed with simple interest at 1% for each month or part of a month. Payments made through ITNS 289 cannot be corrected or refunded, so check the amount against Form 2 before paying.
 4. **Form 3 — intimation.** Tell the department that you have paid, with the challan details.
@@ -153,7 +153,7 @@ Our team at ASKN & Co. LLP has handled **60+ FAST-DS cases**, from eligibility c
 
 ### What is the last date to file a declaration under FAST-DS 2026?
 
-31 December 2026. The scheme came into force on 16 August 2026, and declarations in Form 1 cannot be filed after 31 December 2026. Payment can be made later, within the time allowed after the Form 2 order.
+31 January 2027. The scheme came into force on 16 August 2026, and declarations in Form 1 cannot be filed after 31 January 2027. Payment can be made later, within the time allowed after the Form 2 order.
 
 ### How much tax is payable under FAST-DS 2026?
 
@@ -179,9 +179,9 @@ Yes. A valid declaration, with the amount paid on time, gives immunity from tax,
 
 No. Amounts paid under the scheme are not refundable in any circumstances.
 
-### Will the FAST-DS last date of 31 December 2026 be extended?
+### Has the FAST-DS last date been extended?
 
-The rules and the department's own FAQ fix 31 December 2026 as the last date, and no declaration can be filed after it. As of 22 December 2026 we have not seen any extension notified. A date can in principle be changed by notification, but you should not plan around that: if the extension never comes, the scheme is gone. Collect your documents now.
+Yes. The CBDT extended the last date for filing Form 1 from 31 December 2026 to 31 January 2027, by Notification No. 169/2026 dated 30 December 2026. News reports say the extension followed requests from tax professionals who found it hard to collect old records. We have not seen any statement that this is the final extension, but you should not plan around a further one: if it never comes, the scheme is gone. Collect your documents now.
 
 ### I received an email from the Income Tax Department about foreign assets. What should I do?
 
@@ -201,6 +201,7 @@ No. The scheme is only for foreign assets or income that were not reported. Fili
 - [What FAST-DS will cost: worked examples of the 60% and ₹1 lakh routes](/articles/fast-ds-2026-tax-calculation-examples/)
 - [Documents checklist for each foreign asset](/articles/fast-ds-2026-documents-checklist-foreign-assets/)
 - [FAST-DS for IT employees with RSUs and ESOPs](/articles/fast-ds-2026-rsu-esop-employees-hyderabad/)
+- [RSU and ESPP: ITR filing, Schedule FA and FAST-DS (E-Trade, Fidelity, Morgan Stanley)](/articles/rsu-espp-itr-filing-schedule-fa-etrade-fidelity-morgan-stanley/)
 - [FAST-DS for returning NRIs](/articles/fast-ds-2026-returning-nri-foreign-assets/)
 - [What happens if you miss the last date](/articles/fast-ds-2026-last-date-missed-consequences/)
 - [How to choose a CA firm for FAST-DS: 10 questions to ask](/articles/fast-ds-2026-how-to-choose-ca-firm-questions-to-ask/)
@@ -209,6 +210,6 @@ No. The scheme is only for foreign assets or income that were not reported. Fili
 
 ## How we help
 
-ASKN & Co. LLP handles [FAST-DS 2026 declarations](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) and advises residents and returning NRIs in Hyderabad on foreign assets and foreign income — determining residential status, valuing assets under the scheme rules, choosing the right route, filing Forms 1 and 3, and preparing Schedule FA, FSI and Form 67 correctly in future returns. If you have received a notice about foreign assets, see our [income tax notice reply](/services/income-tax-notice-reply-hyderabad/) service. For cross-border tax planning, see our [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [ITR filing](/services/itr-filing-tax-planning-hyderabad/) services. With the 31 December 2026 deadline close, [contact us](/#contact) as early as possible.
+ASKN & Co. LLP handles [FAST-DS 2026 declarations](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) and advises residents and returning NRIs in Hyderabad on foreign assets and foreign income — determining residential status, valuing assets under the scheme rules, choosing the right route, filing Forms 1 and 3, and preparing Schedule FA, FSI and Form 67 correctly in future returns. If you have received a notice about foreign assets, see our [income tax notice reply](/services/income-tax-notice-reply-hyderabad/) service. For cross-border tax planning, see our [international tax and transfer pricing](/services/international-tax-transfer-pricing-hyderabad/) and [ITR filing](/services/itr-filing-tax-planning-hyderabad/) services. With the 31 January 2027 deadline close, [contact us](/#contact) as early as possible.
 
 > FAST-DS 2026 is contained in Chapter IV of the Finance Act, 2026. Section references to the Black Money Act are to the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015. From tax year 2026-27, foreign assets are reported under the Income-tax Act, 2025.

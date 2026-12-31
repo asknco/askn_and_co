@@ -1,14 +1,15 @@
 ---
 title: FAST-DS 2026 for IT Employees with RSUs and ESOPs: A Guide for Hyderabad Professionals
 seo_title: FAST-DS 2026 for RSU and ESOP Holders: Hyderabad Guide
-description: Working in Hyderabad with RSUs or ESOPs of a foreign parent? How FAST-DS 2026 applies to your US brokerage and bank accounts, and which route fits. Ends 31 Dec.
+description: Working in Hyderabad with RSUs or ESOPs of a foreign parent? How FAST-DS 2026 applies to your US brokerage and bank accounts, and which route fits. Ends 31 Jan.
 date: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-Thousands of technology professionals in Hyderabad receive **RSUs or ESOPs of a foreign parent company**, hold the shares in a US brokerage account and sometimes keep the sale proceeds in a US bank account. Each of these is a foreign asset that must appear in **Schedule FA** of the Indian return. Many people did not know this, and the one-time **FAST-DS 2026** scheme, open until **31 December 2026**, is a way to put it right. This guide explains how the scheme applies to employee share plans. For tax on the plans themselves, see our guide to [RSU and ESOP tax and Schedule FA](/articles/rsu-esop-tax-schedule-fa-india/).
+Thousands of technology professionals in Hyderabad receive **RSUs or ESOPs of a foreign parent company**, hold the shares in a US brokerage account and sometimes keep the sale proceeds in a US bank account. Each of these is a foreign asset that must appear in **Schedule FA** of the Indian return. Many people did not know this, and the one-time **FAST-DS 2026** scheme, open until **31 January 2027**, is a way to put it right. This guide explains how the scheme applies to employee share plans. For tax on the plans themselves, see our guide to [RSU and ESOP tax and Schedule FA](/articles/rsu-esop-tax-schedule-fa-india/).
 
 > **Hold RSUs or foreign shares and not sure what to declare?** [Check your eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
@@ -62,7 +63,7 @@ The ₹10 lakh penalty for non-reporting does not apply where foreign assets oth
 
 ### What is the last date?
 
-31 December 2026 for Form 1. As of 22 December 2026 we have not seen any extension notified.
+31 January 2027 for Form 1, extended by the CBDT from 31 December 2026 (Notification No. 169/2026, dated 30 December 2026).
 
 ### Can ASKN & Co. LLP handle this for employees in Hyderabad?
 
@@ -73,3 +74,5 @@ Yes. We review your brokerage and bank statements, decide the route, value the a
 ASKN & Co. LLP, Chartered Accountants in Madhapur, Hyderabad, work with technology employees on RSU, ESOP and Schedule FA matters every year. See our [FAST-DS service page](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or our [ITR filing and tax planning](/services/itr-filing-tax-planning-hyderabad/) service.
 
 > This guide is general information, not advice on your facts.
+
+For the full ITR side, including ESPP, capital gains and Schedule FA for E-Trade, Fidelity, Morgan Stanley and Schwab accounts, see our guide to [RSU and ESPP tax and ITR filing](/articles/rsu-espp-itr-filing-schedule-fa-etrade-fidelity-morgan-stanley/).

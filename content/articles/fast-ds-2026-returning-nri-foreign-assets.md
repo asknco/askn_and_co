@@ -3,12 +3,13 @@ title: FAST-DS 2026 for Returning NRIs: Foreign Bank Accounts, 401(k) and Proper
 seo_title: FAST-DS 2026 for Returning NRIs: Who Must Declare
 description: Returned to India after working abroad? How FAST-DS 2026 treats your foreign bank accounts, 401(k) and property, and why residential status decides everything.
 date: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-Returning to India after years abroad is when foreign reporting duties start. The foreign bank account, the 401(k), the shares and the property that were never reportable while you were a non-resident can become reportable once you are **resident and ordinarily resident**. The one-time **FAST-DS 2026** scheme, which closes on **31 December 2026**, is a way to regularise anything that was missed. This guide is for returning NRIs. For the full rules, read our main guide, [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
+Returning to India after years abroad is when foreign reporting duties start. The foreign bank account, the 401(k), the shares and the property that were never reportable while you were a non-resident can become reportable once you are **resident and ordinarily resident**. The one-time **FAST-DS 2026** scheme, which closes on **31 January 2027**, is a way to regularise anything that was missed. This guide is for returning NRIs. For the full rules, read our main guide, [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
 
 > **Returned from abroad and unsure what to declare?** [Check your eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
@@ -58,7 +59,7 @@ The exact route depends on her facts. This is the type of mix a Chartered Accoun
 1. Work out your residential status for each year since you returned.
 2. List every foreign account, retirement plan, share holding and property.
 3. Collect statements from the date of opening.
-4. Decide the route and prepare Form 1 well before 31 December.
+4. Decide the route and prepare Form 1 well before 31 January.
 
 ## Frequently asked questions
 
@@ -80,7 +81,7 @@ Yes, subject to the year-by-year conditions. Speak to a Chartered Accountant bef
 
 ### What is the last date?
 
-31 December 2026 for Form 1. As of 22 December 2026 we have not seen any extension notified.
+31 January 2027 for Form 1, extended by the CBDT from 31 December 2026 (Notification No. 169/2026, dated 30 December 2026).
 
 ## How we help
 

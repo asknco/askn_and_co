@@ -220,9 +220,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ─── 8. FAST-DS 2026 reminder (time-limited; removes itself after 31 Dec 2026) ─── */
+  /* ─── 8. FAST-DS 2026 reminder (time-limited; removes itself after 31 Jan 2027) ─── */
   (function () {
-    var ENDS = new Date('2026-12-31T23:59:59+05:30');
+    var ENDS = new Date('2027-01-31T23:59:59+05:30');
     var LANDING = '/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/';
     var msLeft = ENDS - new Date();
     var days = Math.ceil(msLeft / 86400000);
@@ -264,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
     bar.innerHTML =
       '<a class="fastds-bar-link" href="' + LANDING + '#enquire">' +
         '<span class="fastds-bar-chip">' + (days <= 7 ? 'LAST WEEK' : 'FAST-DS 2026') + '</span>' +
-        '<span class="fastds-bar-text">Foreign assets not in your ITR? Declare by 31 Dec — <strong>' + label + '</strong></span>' +
+        '<span class="fastds-bar-text">Foreign assets not in your ITR? Declare by 31 Jan — <strong>' + label + '</strong></span>' +
         '<span class="fastds-bar-cta">Check eligibility &rarr;</span>' +
       '</a>' +
       '<button type="button" class="fastds-bar-close" aria-label="Close reminder">&times;</button>';

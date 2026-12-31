@@ -1,14 +1,15 @@
 ---
 title: What Happens If You Miss the FAST-DS 2026 Last Date? Penalties Explained
 seo_title: Missed FAST-DS 2026 Last Date? Penalties and Risks
-description: What it costs if you do not declare foreign assets before 31 December 2026: Black Money Act tax, penalties, Rs 10 lakh per year and prosecution risk explained.
+description: What it costs if you do not declare foreign assets before 31 January 2027: Black Money Act tax, penalties, Rs 10 lakh per year and prosecution risk explained.
 date: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-**FAST-DS 2026** is a one-time scheme. Declarations close on **31 December 2026**. If you hold foreign assets or income that were not reported in your Indian returns and you do not use the scheme, you stay exposed to the ordinary law. This guide explains what that exposure is. For how the scheme works, see [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
+**FAST-DS 2026** is a one-time scheme. Declarations close on **31 January 2027**. If you hold foreign assets or income that were not reported in your Indian returns and you do not use the scheme, you stay exposed to the ordinary law. This guide explains what that exposure is. For how the scheme works, see [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
 
 > **Still time to act.** [Check your eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
@@ -43,11 +44,11 @@ These reliefs help small holdings, but they do not remove the 30% tax and penalt
 | Prosecution | Immunity under the Black Money Act for the declared items | Exposure remains |
 | Certainty | Form 4 certificate | Open until the matter is closed |
 
-## Is there an extension?
+## Has the last date been extended?
 
-As of 22 December 2026, we have not seen any extension of the last date notified. Do not plan around one. If you wait and no extension comes, the scheme is gone.
+Yes. The CBDT extended the last date for filing Form 1 from 31 December 2026 to **31 January 2027** (Notification No. 169/2026, dated 30 December 2026). Do not plan around a further extension. If you wait and none comes, the scheme is gone.
 
-## What if you cannot finish before 31 December?
+## What if you cannot finish before 31 January?
 
 The last date applies to **filing Form 1**. Payment follows later: within two months from the end of the month in which you receive Form 2, with a further two months allowed at 1% simple interest a month. Filing Form 1 on time is what matters. If you are close to the deadline, speak to a Chartered Accountant today rather than on 30 December.
 
@@ -61,15 +62,15 @@ Tax at 30% and a penalty of three times the tax on undisclosed foreign assets or
 
 The ₹10 lakh penalty does not apply where foreign assets other than immovable property total ₹20 lakh or less. Tax on undisclosed foreign income still applies.
 
-### Will the FAST-DS deadline be extended?
+### Has the FAST-DS deadline been extended?
 
-We have not seen an extension notified as of 22 December 2026. Treat 31 December as final.
+Yes, from 31 December 2026 to 31 January 2027, by Notification No. 169/2026 dated 30 December 2026. Treat 31 January as final and do not wait for another extension.
 
 ### Can I still correct my past returns instead of using FAST-DS?
 
 For some cases, yes. The right choice depends on the amount, the source of funds and which years are open. A Chartered Accountant can compare both before you decide.
 
-### Who should speak to a CA before 31 December?
+### Who should speak to a CA before 31 January?
 
 Anyone with foreign accounts, RSUs, retirement accounts or property abroad that were not shown in Schedule FA, and anyone who received an email from the Income Tax Department about foreign assets.
 

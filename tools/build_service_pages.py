@@ -25,10 +25,10 @@ SERVICES = [
     "slug": "fast-ds-2026-foreign-asset-disclosure-hyderabad",
     "nav": "FAST-DS 2026 Foreign Asset Disclosure",
     "title": "FAST-DS 2026 CA Firm &amp; Filing Help in Hyderabad | ASKN &amp; Co.",
-    "desc": "CA firm for FAST-DS (FASTDS) 2026 in Madhapur, Hyderabad: eligibility, valuation, Form 1 and payment. 60+ cases handled. Declarations close 31 Dec 2026.",
+    "desc": "CA firm for FAST-DS (FASTDS) 2026 in Madhapur, Hyderabad: eligibility, valuation, Form 1 and payment. 60+ cases handled. Declarations close 31 Jan 2027.",
     "h1": "FAST-DS 2026 CA Firm in Hyderabad: Filing Help for Foreign Asset &amp; Income Disclosure",
-    "lead": "Foreign shares, RSUs, bank accounts or income left out of your past returns? The one-time FAST-DS 2026 scheme closes on 31 December 2026. We check your eligibility, value your assets, file your declaration and see it through to the final certificate.",
-    "hero_note": 'Declarations close <strong>31 December 2026</strong> <span data-countdown="2026-12-31T23:59:59+05:30"></span>',
+    "lead": "Foreign shares, RSUs, bank accounts or income left out of your past returns? The one-time FAST-DS 2026 scheme closes on 31 January 2027. We check your eligibility, value your assets, file your declaration and see it through to the final certificate.",
+    "hero_note": 'Declarations close <strong>31 January 2027</strong> <span data-countdown="2027-01-31T23:59:59+05:30"></span>',
     "service_type": "FAST-DS 2026 foreign asset and income disclosure",
     "wa_message": "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration.",
     "intro": [
@@ -42,7 +42,7 @@ SERVICES = [
       "Check of what was and was not reported in past returns",
       "Choice of route — ₹1 lakh fee or 60% — and eligibility limits",
       "Valuation as on 31 March 2026 under the scheme rules",
-      "Form 1 declaration filed before 31 December 2026",
+      "Form 1 declaration filed before 31 January 2027",
       "Tracking of the Form 2 order and payment through ITNS 289",
       "Form 3 intimation and Form 4 certificate",
       "Schedule FA, FSI and Form 67 set up correctly for future returns",
@@ -51,12 +51,12 @@ SERVICES = [
     "steps": [
       ("Eligibility call", "We confirm whether you need the scheme at all, which route applies, and the documents needed. Many people find a revised or updated return is enough."),
       ("Collect &amp; value", "Statements for every foreign account and holding are collected, and each asset is valued as on 31 March 2026 under the scheme rules."),
-      ("Declare", "Form 1 is prepared, reviewed with you line by line and filed on the e-filing portal before 31 December 2026."),
+      ("Declare", "Form 1 is prepared, reviewed with you line by line and filed on the e-filing portal before 31 January 2027."),
       ("Pay &amp; close", "We check the Form 2 order, guide the payment, file Form 3 and obtain the Form 4 certificate — then keep your future returns compliant."),
     ],
     "faq": [
       ("Which CA firm can help with FAST-DS (FASTDS) 2026 in Hyderabad?", "ASKN &amp; Co. LLP, Chartered Accountants at Madhapur, Hyderabad, handles FAST-DS 2026 declarations end to end: eligibility check, valuation, Form 1, payment and the final certificate, for technology employees with RSUs, returning NRIs and families with foreign accounts. We have handled more than 60 FAST-DS cases. FASTDS, FAST DS and FAST-DS all mean the same scheme. To compare any firm, use our <a href=\"/articles/fast-ds-2026-how-to-choose-ca-firm-questions-to-ask/\">ten questions to ask a CA firm for FAST-DS</a>."),
-      ("What is the last date for FAST-DS 2026?", "Declarations in Form 1 must be filed on or before 31 December 2026. Payment is made later, within the time allowed after the department issues its order in Form 2."),
+      ("What is the last date for FAST-DS 2026?", "Declarations in Form 1 must be filed on or before 31 January 2027. The CBDT extended the date from 31 December 2026 by Notification No. 169/2026, dated 30 December 2026. Payment is made later, within the time allowed after the department issues its order in Form 2."),
       ("Who should use FAST-DS 2026?", "Residents who held foreign assets — shares, RSUs, ESOPs, bank or brokerage accounts, retirement accounts or property — or earned foreign income that was not reported in their returns for any year up to 31 March 2026. Technology employees, returning NRIs and families of students who studied or worked abroad are the most common cases."),
       ("How much does FAST-DS cost?", "A flat fee of ₹1 lakh where the asset (up to ₹5 crore) was bought from income already taxed in India or earned while non-resident, and only Schedule FA reporting was missed. Where foreign income was never taxed, 60% of the value of the asset and income, up to ₹1 crore. Our professional fee is quoted upfront after the eligibility call."),
       ("Do I need FAST-DS if my foreign assets are small?", "Not always. The ₹10 lakh penalty and prosecution under the Black Money Act do not apply where foreign assets other than immovable property were within ₹20 lakh in total, but the income still has to be taxed and future returns must report the assets. We tell you whether the scheme is worth using in your case."),
@@ -68,7 +68,7 @@ SERVICES = [
       "overline": "FAST-DS 2026 · CLOSES 31 DECEMBER",
       "heading": "Check if FAST-DS applies to you",
       "sub": "Send us a WhatsApp message with what you hold abroad — shares, RSUs, bank or retirement accounts, property or income — and since when. A Chartered Accountant will reply, usually the same working day, to confirm whether you need the scheme, which route applies and what it will cost.",
-      "points": ["Eligibility and route checked before anything is filed", "Valuation under the scheme rules, done right the first time", "Form 1 filed before 31 December 2026, then tracked to the Form 4 certificate"],
+      "points": ["Eligibility and route checked before anything is filed", "Valuation under the scheme rules, done right the first time", "Form 1 filed before 31 January 2027, then tracked to the Form 4 certificate"],
       "whatsapp_only": True,
       "wa_text": "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: ",
       "card_title": "Message a Chartered Accountant on WhatsApp",
@@ -619,7 +619,7 @@ FASTDS_EXTRA = """
           <thead><tr><th scope="col">What</th><th scope="col">When</th></tr></thead>
           <tbody>
             <tr><th scope="row">Scheme came into force</th><td>16 August 2026</td></tr>
-            <tr><th scope="row">Last date to file Form 1</th><td>31 December 2026</td></tr>
+            <tr><th scope="row">Last date to file Form 1</th><td>31 January 2027 (extended from 31 December 2026)</td></tr>
             <tr><th scope="row">Valuation date for assets</th><td>31 March 2026</td></tr>
             <tr><th scope="row">Form 2 (order stating the amount)</th><td>Within one month from the end of the month in which you file Form 1</td></tr>
             <tr><th scope="row">Payment (challan ITNS 289)</th><td>Within two months from the end of the month of Form 2; a further two months with interest at 1% a month</td></tr>

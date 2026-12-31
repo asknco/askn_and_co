@@ -10,13 +10,13 @@ ba = importlib.util.module_from_spec(spec); spec.loader.exec_module(ba)
 
 URL = f"{ba.BASE}/fast-ds-estimator/"
 TITLE = "FAST-DS 2026 Estimator: Which Route Fits and What It Costs"
-DESC = "Free FAST-DS 2026 estimator: enter what you hold abroad to see the likely route, the amount payable and whether the scheme applies. Last date 31 December 2026."
+DESC = "Free FAST-DS 2026 estimator: enter what you hold abroad to see the likely route, the amount payable and whether the scheme applies. Last date 31 January 2027."
 
 FAQ = [
     ("Is this estimator financial or tax advice?", "No. It gives an indicative result from the rules summarised on this page. The route and amount depend on your residential status, the source of funds, how the assets are valued under the scheme and your past returns. Have a Chartered Accountant confirm before you file."),
     ("How is the 60% worked out?", "Under Route 1 the tax is 30% of the declared value plus an equal additional amount, which is 60% in all. The declared value is the asset value plus the income declared, up to ₹1 crore in total."),
     ("How is a foreign bank account valued?", "At the total of all deposits made into the account since it was opened, up to 31 March 2026, not the balance on that date. Re-deposits of money withdrawn from the same account are not counted again."),
-    ("What is the last date for FAST-DS 2026?", "31 December 2026 for filing Form 1. Foreign statements and valuations take time to collect, so start now."),
+    ("What is the last date for FAST-DS 2026?", "31 January 2027 for filing Form 1, extended by the CBDT from 31 January 2027. Foreign statements and valuations take time to collect, so start now."),
 ]
 
 schema = {
@@ -41,7 +41,7 @@ BODY = """
     <div class="container page-hero-body">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">FAST-DS 2026 Estimator</span></nav>
       <h1 class="page-hero-title">FAST-DS 2026 Estimator: which route fits and what will it cost?</h1>
-      <p class="hero-sub">Answer five quick questions about what you hold abroad. You get the likely route, the amount payable and what to do next. Declarations close on <strong>31 December 2026</strong> <span data-countdown="2026-12-31T23:59:59+05:30"></span></p>
+      <p class="hero-sub">Answer five quick questions about what you hold abroad. You get the likely route, the amount payable and what to do next. Declarations close on <strong>31 January 2027</strong> <span data-countdown="2027-01-31T23:59:59+05:30"></span></p>
     </div>
   </header>
 
@@ -121,7 +121,7 @@ FAQ_HTML
         summary = 'already reported';
       } else if (source === 'untaxed') {
         if (base > 100) {
-          html = '<h3>The scheme may not be available</h3><p>Under Route 1 the asset value plus income must be <strong>₹1 crore or less</strong> in total. Yours is about ' + money(base) + '. The ceiling is a cut-off, not a slab, so you cannot declare part of it. Get advice on the alternatives before 31 December.</p>';
+          html = '<h3>The scheme may not be available</h3><p>Under Route 1 the asset value plus income must be <strong>₹1 crore or less</strong> in total. Yours is about ' + money(base) + '. The ceiling is a cut-off, not a slab, so you cannot declare part of it. Get advice on the alternatives before 31 Janember.</p>';
           summary = 'Route 1, above the ₹1 crore ceiling at ' + money(base);
         } else {
           var pay = base * 0.6;
@@ -131,7 +131,7 @@ FAQ_HTML
       } else {
         var why = source === 'taxed' ? 'bought from income already taxed in India' : 'earned abroad while non-resident';
         if (assets > 500) {
-          html = '<h3>The scheme may not be available</h3><p>Under Route 2 the total asset value must be <strong>₹5 crore or less</strong>. Yours is about ' + money(assets) + '. Get advice on the alternatives before 31 December.</p>';
+          html = '<h3>The scheme may not be available</h3><p>Under Route 2 the total asset value must be <strong>₹5 crore or less</strong>. Yours is about ' + money(assets) + '. Get advice on the alternatives before 31 Janember.</p>';
           summary = 'Route 2, above the ₹5 crore ceiling at ' + money(assets);
         } else {
           html = '<h3>Likely Route 2: a fixed fee of ₹1 lakh</h3><p>Your asset was ' + why + ' but not shown in Schedule FA. Route 2 charges a fixed <strong>₹1 lakh</strong> for assets up to ₹5 crore and gives immunity from penalty and prosecution under the Black Money Act.</p>';

@@ -3,6 +3,7 @@ title: What Will FAST-DS 2026 Cost? Tax Calculation with Worked Examples
 seo_title: FAST-DS 2026 Tax Calculation: 60% and Rs 1 Lakh Examples
 description: Worked examples of the FAST-DS 2026 cost: the 60% route, the Rs 1 lakh fixed fee, bank account valuation and the Rs 1 crore and Rs 5 crore limits explained.
 date: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
@@ -45,7 +46,7 @@ Arun has untaxed foreign income and assets worth ₹1.2 crore in total.
 
 - This is above the Route 1 ceiling of ₹1 crore.
 - The scheme is **not available** for him, and he cannot declare only ₹1 crore of it.
-- He needs advice on the alternatives before 31 December.
+- He needs advice on the alternatives before 31 January.
 
 ## Example 4: a bank account with small balance, big deposits
 
@@ -86,6 +87,6 @@ No. Amounts paid under the scheme are not refundable in any circumstances.
 
 ## How we help
 
-ASKN & Co. LLP, Chartered Accountants in Madhapur, Hyderabad, work out the route and the amount for your case, value the assets and file Form 1. [Send us your details](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or call [+91 98495 41701](tel:+919849541701). Declarations close on 31 December 2026.
+ASKN & Co. LLP, Chartered Accountants in Madhapur, Hyderabad, work out the route and the amount for your case, value the assets and file Form 1. [Send us your details](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or call [+91 98495 41701](tel:+919849541701). Declarations close on 31 January 2027.
 
 > The examples are illustrations with round numbers, not advice on your facts.

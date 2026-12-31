@@ -45,7 +45,7 @@ Taxpayers with foreign assets cannot use ITR-1; they must file ITR-2 (or ITR-3 i
 
 ## Why it matters
 
-Non-disclosure of foreign assets falls under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, which carries a penalty of up to ₹10 lakh for each year of non-disclosure, apart from tax and penalty on any undisclosed income. Limited relief applies for small amounts of movable assets, but the safest course is always to report every foreign asset accurately. The department receives information on foreign accounts from other countries under automatic exchange of information. If foreign assets were left out of earlier returns, the one-time [FAST-DS 2026 disclosure scheme](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/) is open until 31 December 2026.
+Non-disclosure of foreign assets falls under the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, which carries a penalty of up to ₹10 lakh for each year of non-disclosure, apart from tax and penalty on any undisclosed income. Limited relief applies for small amounts of movable assets, but the safest course is always to report every foreign asset accurately. The department receives information on foreign accounts from other countries under automatic exchange of information. If foreign assets were left out of earlier returns, the one-time [FAST-DS 2026 disclosure scheme](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/) is open until 31 January 2027.
 
 ## A checklist for RSU and ESOP holders
 
@@ -80,3 +80,5 @@ ASKN & Co. LLP prepares returns for employees with RSUs, ESOPs and foreign accou
 > This article is based on the Income-tax Act, 1961, which applies up to tax year 2025-26. The Income-tax Act, 2025 applies from tax year 2026-27.
 
 Invest in US shares through an app such as INDmoney? Read our guide to [tax, Schedule FA and TCS on US stocks](/articles/us-stocks-indmoney-tax-schedule-fa-tcs-india/).
+
+Holding shares at E-Trade, Fidelity, Morgan Stanley or Schwab? Read our step-by-step guide to [RSU and ESPP tax and ITR filing](/articles/rsu-espp-itr-filing-schedule-fa-etrade-fidelity-morgan-stanley/).

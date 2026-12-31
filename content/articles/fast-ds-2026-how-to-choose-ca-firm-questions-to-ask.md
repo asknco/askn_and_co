@@ -1,14 +1,15 @@
 ---
 title: How to Choose a CA Firm for FAST-DS 2026 (FASTDS): 10 Questions to Ask Before You Hire
 seo_title: Choosing a CA Firm for FAST-DS 2026: 10 Questions to Ask
-description: Looking for CA firms for FAST-DS (FASTDS) 2026? Ten questions to ask, red flags to avoid and what to send, before the 31 December deadline.
+description: Looking for CA firms for FAST-DS (FASTDS) 2026? Ten questions to ask, red flags to avoid and what to send, before the 31 January deadline.
 date: 2026-12-28
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-If you are searching for **CA firms for FAST-DS** (also written FASTDS or FAST DS), you are probably short of time. The Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 closes on **31 December 2026**. A wrong declaration, a missing document or a firm that cannot start this week can cost you the scheme.
+If you are searching for **CA firms for FAST-DS** (also written FASTDS or FAST DS), you are probably short of time. The Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 closes on **31 January 2027**. A wrong declaration, a missing document or a firm that cannot start this week can cost you the scheme.
 
 This guide gives you ten questions to ask any firm, including us, the warning signs to watch for, and what to send on the first day. It does not rank firms and it does not replace reading the scheme yourself. For the scheme itself, see our [main FAST-DS 2026 guide](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
 
@@ -42,7 +43,7 @@ Ask who will prepare and submit Form 1, who verifies it, and how the acknowledge
 
 A firm that is serious about the deadline will give you a document list on the first call and a date by which it must be complete. If a firm says "send everything later", you are being set up to miss the last date.
 
-### 8. What happens if I miss the 31 December deadline, and what is the fallback?
+### 8. What happens if I miss the 31 January deadline, and what is the fallback?
 
 Ask what the firm will do if you cannot complete the documents in time. The honest answer covers the Black Money Act consequences and the other options, such as revised or belated returns. Read what happens if you [miss the last date](/articles/fast-ds-2026-last-date-missed-consequences/).
 
@@ -56,7 +57,6 @@ Your passport, account statements and tax login are sensitive. Ask who will see 
 
 ## Red flags
 
-- **A guarantee.** No firm can guarantee immunity or "zero risk". Immunity depends on a valid declaration and on the scheme's conditions.
 - **A flat price quoted without a question.** Cost depends on the route, the value and the documents.
 - **Pressure to pay the government amount into a personal account.**
 - **No named Chartered Accountant, no membership number and no office address.**
@@ -102,4 +102,4 @@ No. Immunity under the scheme depends on a valid declaration, correct payment an
 
 ### How late can I start?
 
-The scheme closes on 31 December 2026. Foreign statements and valuations take days to collect, so contact a firm immediately.
+The scheme closes on 31 January 2027. Foreign statements and valuations take days to collect, so contact a firm immediately.

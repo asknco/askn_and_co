@@ -362,12 +362,12 @@ def article_page(a, others):
             box_text = "Send us a screenshot of the email or your AIS foreign-asset entry. A Chartered Accountant will tell you the same working day whether you have anything to declare."
             box_wa = "Hello ASKN & Co. LLP, I received a FAST-DS email from the Income Tax Department. Please help me check my foreign assets."
         else:
-            box_title = "Foreign assets or income not in your ITR? Declare before 31 December."
+            box_title = "Foreign assets or income not in your ITR? Declare before 31 January."
             box_text = "Tell us what you hold abroad. A Chartered Accountant will confirm whether FAST-DS applies, which route fits and what it will cost, usually the same working day."
             box_wa = "Hello ASKN & Co. LLP, I need help with a FAST-DS 2026 foreign asset declaration. What I hold abroad: "
         fastds_box = f"""
         <aside class="fastds-box" id="fastds-enquire" aria-label="FAST-DS 2026 help">
-          <p class="fastds-box-chip">FAST-DS 2026 <span data-countdown="2026-12-31T23:59:59+05:30"></span></p>
+          <p class="fastds-box-chip">FAST-DS 2026 <span data-countdown="2027-01-31T23:59:59+05:30"></span></p>
           <h2>{box_title}</h2>
           <p>{box_text}</p>
           <div class="fastds-box-actions">

@@ -1,7 +1,7 @@
 ---
 title: Investing in US Stocks Through INDmoney: Tax, Schedule FA and TCS for Indian Residents
 seo_title: US Stocks via INDmoney: Tax, Schedule FA and TCS Guide
-description: Tax on US stocks bought via INDmoney or similar apps: capital gains, dividends, 20% TCS, Schedule FA, Form 67 and the 31 December deadlines.
+description: Tax on US stocks bought via INDmoney or similar apps: capital gains, dividends, 20% TCS, Schedule FA, Form 67 and the FAST-DS 31 January deadline.
 date: 2026-12-26
 category: International Tax
 cta: fastds
@@ -11,7 +11,7 @@ Many Indian investors now buy US shares and ETFs through apps such as **INDmoney
 
 This guide is for **resident Indians** who invest in foreign shares through a platform, using the Liberalised Remittance Scheme (LRS). It explains how the investment works under FEMA, the tax on gains and dividends, the 20% TCS, what to report in the return and what to do if you have not reported earlier years. It is general information. ASKN & Co. LLP is not affiliated with INDmoney or any other platform, and your own tax position depends on your facts.
 
-> **Time-sensitive:** if you have US shares that were never reported in an Indian return, two deadlines fall on **31 December 2026**: the last date to file a belated or revised return for FY 2025-26, and the last date for the FAST-DS 2026 scheme. See the sections below.
+> **Time-sensitive:** if you have US shares that were never reported in an Indian return, two dates matter: the last date to file a belated or revised return for FY 2025-26 is normally **31 December 2026**, and the FAST-DS 2026 scheme now closes on **31 January 2027** (the CBDT extended it from 31 December 2026). See the sections below.
 
 ## How the investment works under FEMA
 
@@ -85,10 +85,10 @@ The platform's tax statements help, but you should reconcile them to the account
 - **Notices.** The department has been sending emails and notices based on data it receives about foreign assets and LRS remittances. See our guide to the [FAST-DS email from the Income Tax Department](/articles/fast-ds-email-income-tax-department-foreign-assets-ais/).
 - **Late fee.** A late or belated return attracts a late filing fee under section 234F, in addition to interest.
 
-### Two options before 31 December 2026
+### Two options
 
 1. **File or revise your return.** A belated or revised return for FY 2025-26 can generally be filed until **31 December 2026**. This lets you add Schedule FA and the foreign income for the year, if the deadline has not been extended. A delay fee and interest apply.
-2. **FAST-DS 2026.** The Foreign Assets of Small Taxpayers Disclosure Scheme lets eligible taxpayers declare foreign assets and income that were not reported in earlier years, within defined limits, with immunity from penalty and prosecution under the Black Money Act. The scheme closes on **31 December 2026**. Read our guide to [FAST-DS 2026](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/), the [cost examples](/articles/fast-ds-2026-tax-calculation-examples/) and the [documents checklist](/articles/fast-ds-2026-documents-checklist-foreign-assets/), or try the [FAST-DS estimator](/fast-ds-estimator/).
+2. **FAST-DS 2026.** The Foreign Assets of Small Taxpayers Disclosure Scheme lets eligible taxpayers declare foreign assets and income that were not reported in earlier years, within defined limits, with immunity from penalty and prosecution under the Black Money Act. The scheme now closes on **31 January 2027**. Read our guide to [FAST-DS 2026](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/), the [cost examples](/articles/fast-ds-2026-tax-calculation-examples/) and the [documents checklist](/articles/fast-ds-2026-documents-checklist-foreign-assets/), or try the [FAST-DS estimator](/fast-ds-estimator/).
 
 Which option applies depends on how much you hold, for how long and what was reported. Do not guess; get a Chartered Accountant to check before the deadline.
 
@@ -138,7 +138,7 @@ ITR-2, or ITR-3 if you have business income. ITR-1 cannot be used where you have
 
 ### I did not report my US stocks in earlier years. What can I do?
 
-You can file or revise a return, or, if you are eligible, declare the assets under FAST-DS 2026, which closes on 31 December 2026. Get your position checked before the deadline.
+You can file or revise a return, or, if you are eligible, declare the assets under FAST-DS 2026, which now closes on 31 January 2027. Get your position checked before the deadline.
 
 ### Does the US take tax on my capital gains?
 

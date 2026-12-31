@@ -1,15 +1,15 @@
 ---
 title: Received a FAST-DS Email from the Income Tax Department? What It Means and What to Do
-seo_title: FAST-DS Email from Income Tax Dept: What to Do Before 31 Dec
-description: Got an Income Tax email about foreign assets and FAST-DS 2026? It is not a notice. How to check AIS Foreign Assets Information and act before 31 December.
+seo_title: FAST-DS Email from Income Tax Dept: What to Do Before 31 Jan
+description: Got an Income Tax email about foreign assets and FAST-DS 2026? It is not a notice. How to check AIS Foreign Assets Information and act before 31 January.
 date: 2026-12-09
-updated: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds-email
 ---
 
-Many taxpayers have received an email from the Income Tax Department saying that their records indicate overseas financial interests, such as a foreign bank account, shares or property, and pointing them to the **FAST-DS 2026** scheme. If you have received one, the first reaction is usually worry. This guide explains what the email is, what it is not, and what to do before the scheme closes on **31 December 2026**.
+Many taxpayers have received an email from the Income Tax Department saying that their records indicate overseas financial interests, such as a foreign bank account, shares or property, and pointing them to the **FAST-DS 2026** scheme. If you have received one, the first reaction is usually worry. This guide explains what the email is, what it is not, and what to do before the scheme closes on **31 January 2027**.
 
 > **Received the email and not sure what to do?** [Send us the details on WhatsApp](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20received%20a%20FAST-DS%20email%20from%20the%20Income%20Tax%20Department.%20Please%20help%20me%20check%20my%20foreign%20assets.) or call [+91 98495 41701](tel:+919849541701). A Chartered Accountant will check your Annual Information Statement against your returns and tell you whether there is anything to declare.
 
@@ -22,7 +22,7 @@ The email is a system-generated advisory. It says the department's records sugge
 - It does **not** mean the department has concluded that you have hidden anything.
 - It **does** mean the department holds some information about foreign assets or accounts linked to your PAN, usually received from other countries or from reporting institutions.
 
-Ignoring it is still risky. The department now has the data and the scheme is a one-time chance to regularise unreported assets on defined terms. After 31 December 2026 that chance is gone, and a later notice under the Black Money Act could carry a tax of 30%, penalty and, in serious cases, prosecution.
+Ignoring it is still risky. The department now has the data and the scheme is a one-time chance to regularise unreported assets on defined terms. After 31 January 2027 that chance is gone, and a later notice under the Black Money Act could carry a tax of 30%, penalty and, in serious cases, prosecution.
 
 ## What to check, step by step
 
@@ -31,7 +31,7 @@ Ignoring it is still risky. The department now has the data and the scheme is a 
 3. **Compare it with your returns.** Check whether each item appears in Schedule FA (foreign assets) and Schedule FSI (foreign source income) of your past returns, for every year you were a resident.
 4. **Check your residential status for each year.** Only a person who was resident in India in the year the asset was acquired or the income arose is covered. A returning NRI is often caught by earlier resident years.
 5. **Classify the gap.** The result usually falls into one of the cases in the table below.
-6. **Decide before 31 December 2026.** Form 1 cannot be filed after that date. Allow time to collect foreign statements and valuations.
+6. **Decide before 31 January 2027.** Form 1 cannot be filed after that date. Allow time to collect foreign statements and valuations.
 
 | What you find | What it usually means | What to do |
 |---|---|---|
@@ -80,7 +80,7 @@ Then there is nothing to declare. Check the AIS entry, give feedback if it is wr
 
 ### What is the last date for FAST-DS 2026?
 
-31 December 2026. As of 22 December 2026 we have not seen any extension notified, so do not plan around one.
+31 January 2027. The CBDT extended it from 31 December 2026 (Notification No. 169/2026, dated 30 December 2026). Do not plan around a further extension.
 
 ### Can ASKN & Co. LLP help if I received this email?
 

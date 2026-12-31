@@ -1,14 +1,15 @@
 ---
 title: How to File FAST-DS 2026 Form 1, Step by Step, and What Happens After
 seo_title: FAST-DS 2026 Form 1: How to File, Steps and Next Forms
-description: How to file FAST-DS 2026 Form 1 on the income tax portal, what to prepare, and what Forms 2, 3 and 4 and the payment deadlines mean. Last date 31 December.
+description: How to file FAST-DS 2026 Form 1 on the income tax portal, what to prepare, and what Forms 2, 3 and 4 and the payment deadlines mean. Last date 31 January.
 date: 2026-12-22
+updated: 2026-12-31
 category: International Tax
 author: CA Srivatsav Aellanki
 cta: fastds
 ---
 
-Form 1 is the declaration you file to use the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It must be filed on the income tax e-filing portal on or before **31 December 2026**. This guide walks through what to decide and collect before you open the form, how filing works on the portal, and what happens after you submit. For the rules behind the scheme, read our main guide: [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
+Form 1 is the declaration you file to use the **Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (FAST-DS 2026)**. It must be filed on the income tax e-filing portal on or before **31 January 2027**. This guide walks through what to decide and collect before you open the form, how filing works on the portal, and what happens after you submit. For the rules behind the scheme, read our main guide: [FAST-DS 2026 explained](/articles/fast-ds-2026-foreign-assets-income-disclosure-scheme/).
 
 > **Want a Chartered Accountant to prepare and file Form 1 for you?** [Check your eligibility](/services/fast-ds-2026-foreign-asset-disclosure-hyderabad/) or [WhatsApp us](https://wa.me/919849541701?text=Hello%20ASKN%20%26%20Co.%20LLP%2C%20I%20need%20help%20with%20a%20FAST-DS%202026%20foreign%20asset%20declaration.) / call [+91 98495 41701](tel:+919849541701).
 
@@ -57,14 +58,14 @@ The department's own email to taxpayers describes the path on the e-filing porta
 | Leaving an account or asset out of Form 1 | Whatever is not declared is not protected |
 | Valuing a bank account at its balance | The scheme counts total deposits since opening |
 | Choosing the wrong route | A wrong category or value can put the declaration at risk after a non-refundable payment |
-| Missing the filing window | Form 1 cannot be filed after 31 December 2026 |
+| Missing the filing window | Form 1 cannot be filed after 31 January 2027 |
 | Paying the wrong amount on ITNS 289 | Payments cannot be corrected or refunded |
 
 ## Frequently asked questions
 
 ### What is the last date to file Form 1 under FAST-DS 2026?
 
-31 December 2026. As of 22 December 2026 we have not seen any extension notified, so plan for that date.
+31 January 2027, extended by the CBDT from 31 December 2026 (Notification No. 169/2026, dated 30 December 2026).
 
 ### Where do I file Form 1?
 
@@ -78,13 +79,13 @@ Yes, but it is not a simple form to get right. The route, valuation and list of 
 
 The order must be issued within one month from the end of the month in which you file Form 1.
 
-### Can I pay after the deadline of 31 December?
+### Can I pay after the deadline of 31 January?
 
 The deadline applies to filing Form 1. Payment follows its own timeline after Form 2, as described above.
 
 ### What if I file and then realise I missed an asset?
 
-Only what is declared in Form 1 is covered. If you find an omission while you still have time before 31 December, speak to a Chartered Accountant at once about how to deal with it.
+Only what is declared in Form 1 is covered. If you find an omission while you still have time before 31 January, speak to a Chartered Accountant at once about how to deal with it.
 
 ## How we help
 
