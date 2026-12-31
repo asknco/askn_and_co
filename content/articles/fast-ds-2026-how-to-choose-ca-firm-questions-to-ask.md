@@ -96,10 +96,6 @@ The declaration is filed online, so you can do it yourself. Many people use a Ch
 
 Yes. FASTDS, FAST DS and FAST-DS all refer to the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026.
 
-### Can a CA firm guarantee that I will not face any action?
-
-No. Immunity under the scheme depends on a valid declaration, correct payment and meeting the scheme's conditions. Be careful with any firm that offers a guarantee.
-
 ### How late can I start?
 
 The scheme closes on 31 January 2027. Foreign statements and valuations take days to collect, so contact a firm immediately.
